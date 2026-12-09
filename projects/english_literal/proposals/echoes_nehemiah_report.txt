@@ -1,0 +1,52 @@
+Echoes file: /home/andrew/projects/translation_prep/output/Nehemiah_echoes.json (Nehemiah)
+16 proposal(s) written to projects/english_literal/proposals/echoes_nehemiah.csv
+
+ALREADY HAS AN ENTRY       H2388 2282 ḥāzaq: 'be firm' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H3372 3384 yārēʾ: 'fear' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H5800: 6124 ʿāzab (8 uses), 6125 ʿāzab (1 uses); took 6124
+ALREADY HAS AN ENTRY       H5800 6124 ʿāzab: 'leave' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H7235: 7791 rābâ (8 uses), 7792 rābâ (0 uses); took 7791
+ALREADY HAS AN ENTRY       H7235 7791 rābâ: 'be much' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H6086 6455 ʿēṣ: 'tree' (main) [approved], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H4399 4530 mĕlāʾkâ: 'occupation' (main) [proposed], left unchanged (the echo suggests 'work')
+LEMMA CHOSEN BY USE        H2691: 2639 ḥāṣēr (5 uses), 2638 ḥāṣēr (4 uses); took 2639
+CHOOSE THE WORD            H2691 2639 ḥāṣēr: 'settled abode' - no translation keeps one word; KJV: villages 11:25, 11:25, 11:30, 12:28, 12:29; courts 8:16, 8:16, 13:7; court 3:25
+ALREADY HAS AN ENTRY       H6242 6634 ʿeśrîm: 'twenty' (main) [approved], left unchanged (agrees with the echo)
+PROPOSED                   H2142 2016 zākar: 'remember'
+PROPOSED                   H3034 3026 yādâ: 'confess'
+ALREADY HAS AN ENTRY       H582 6145 ʾĕnôš: 'man' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H7891 8525 šîr: 'sing' - no translation keeps one word; KJV: singers 7:1, 7:44, 7:73, 10:28, 10:39, 11:22, 11:23, 12:28, 12:29, 12:42, 12:45, 12:46, 12:47, 13:5, 13:10; men 7:67; women 7:67
+ALREADY HAS AN ENTRY       H4687 4858 miṣwâ: 'commandment' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H7342 7907 rāḥāb: 'broad'
+ALREADY HAS AN ENTRY       H8179 8837 šaʿar: 'gate' (main) [approved], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H1817: 1670 delet (11 uses), 1668 dāl (0 uses), 1669 dālâ (0 uses); took 1670
+PROPOSED                   H1817 1670 delet: 'door'
+CHOOSE THE WORD            H3789 3859 kātab: 'write' - no translation keeps one word; KJV: written 6:6, 7:5, 8:14, 8:15, 10:34, 10:36, 12:23, 13:1; write 9:38; recorded 12:22
+LEMMA CHOSEN BY USE        H5612: 5914 sēper (9 uses), 5915 siprâ (0 uses); took 5914
+ALREADY HAS AN ENTRY       H5612 5914 sēper: 'missive' (main) [proposed], left unchanged (the echo suggests 'book')
+ALREADY HAS AN ENTRY       H2320 2212 ḥōdeš: 'month' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H6908 7419 qābaṣ: 'gather'
+CHOOSE THE WORD (ROOT)     H4929 5137 mišmār: 'place of confinement'
+CHOOSE THE WORD (ROOT)     H4931 5140 mišmeret: 'guard'
+ROOT MEMBER HAS AN ENTRY   H8104 8756: 'keep' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED TO ENTRY   H3548 3583: 'priest' [proposed] kept, rule added
+CHOOSE THE WORD (ROOT)     H3550 3585 kĕhunnâ: 'priesthood'
+CHOOSE THE WORD (ROOT)     H7778 8404 šōʿēr: 'porter'
+ROOT MEMBER HAS AN ENTRY   H8179 8837: 'gate' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4687 4858: 'commandment' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H6680 7140: 'command' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5892 6245: 'city' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4557 4708: 'number' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5608 5910: 'enumerator' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5612 5914: 'missive' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H2388 2282: 'be firm' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H2389 2283 ḥāzāq: no row
+ROOT MEMBER USED ONCE      H1960 1817 huyyĕdôt: no row
+ROOT RULE ADDED            H3034 3026: יָדָה
+CHOOSE THE WORD (ROOT)     H8426 9112 tôdâ: 'thanksgiving'
+ROOT MEMBER HAS AN ENTRY   H4397 4529: 'messenger' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4399 4530: 'occupation' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H7339 7903 rĕḥôb: 'broad open place'
+ROOT RULE ADDED            H7342 7907: רָחַב
+ROOT RULE ADDED            H7891 8525: שׁיר
+CHOOSE THE WORD (ROOT)     H7892 8526 šîr: 'song'
