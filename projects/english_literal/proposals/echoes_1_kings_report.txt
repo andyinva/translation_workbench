@@ -1,0 +1,53 @@
+Echoes file: /home/andrew/projects/translation_prep/output/1_Kings_echoes.json (1 Kings)
+13 proposal(s) written to projects/english_literal/proposals/echoes_1_kings.csv
+
+ALREADY HAS AN ENTRY       H6086 6455 ʿēṣ: 'tree' (main) [approved], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H6240 6632 ʿāśār: 'ten' - no translation keeps one word; KJV: twelve 4:7, 4:26, 7:15, 7:25, 7:44, 10:20, 10:26, 11:30, 16:23, 18:31, 19:19; fifteenth 12:32, 12:33; eleventh 6:38; thirteen 7:1; fifteen 7:3; eighteen 7:15; fourteen 8:65; seventeen 14:21; eighteenth 15:1; twelfth 19:19; made 22:48; seventeenth 22:51
+ALREADY HAS AN ENTRY       H4421 4556 milḥāmâ: 'war' (main) [proposed], left unchanged (the echo suggests 'battle')
+ALREADY HAS AN ENTRY       H3772 3841 kārat: 'cut off' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H7901 8538 šākab: 'lie down' - no translation keeps one word; KJV: slept 2:10, 11:21, 11:43, 14:20, 14:31, 15:8, 15:24, 16:6, 16:28, 22:40, 22:50; laid 3:20, 3:20, 17:19; lay 19:5, 21:27; laid him down 19:6, 21:4; lie 1:2; sleep 1:21; overlaid 3:19
+ALREADY HAS AN ENTRY       H2076 1945 zābaḥ: 'sacrifice' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H4427: 4562 mālak (62 uses), 4563 mālak (0 uses); took 4562
+ALREADY HAS AN ENTRY       H4427 4562 mālak: 'be king' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H3899 3981 leḥem: 'bread' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H5800: 6124 ʿāzab (12 uses), 6125 ʿāzab (0 uses); took 6124
+CHOOSE THE WORD            H5800 6124 ʿāzab: 'leave' - no translation keeps one word; KJV: forsaken 11:33, 18:18, 19:10, 19:14; forsook 9:9, 12:8, 12:13; left 14:10, 19:20, 21:21; forsake 6:13; leave 8:57
+ALREADY HAS AN ENTRY       H127 1085 ʾădāmâ: 'ground' (main) [proposed], left unchanged (agrees with the echo)
+CHECK FIRST                H6030: Homograph? Strong's puts 'answer' and Ruth 1:21 'testified against' under one number; 1:21 may be the root 'to humble, afflict' (H6031). See the text-base section.
+ALREADY HAS AN ENTRY       H582 6145 ʾĕnôš: 'man' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H1285 1102 bĕrît: 'covenant' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H113 908 ʾādôn: 'lord' (main) [approved], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H6242 6634 ʿeśrîm: 'twenty' (main) [approved], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H2398 2293 ḥāṭāʾ: 'miss' (main) [proposed], left unchanged (the echo suggests 'sin')
+PROPOSED                   H730 7862 ʾerez: 'cedar'
+ALREADY HAS AN ENTRY       H1129 907 bānâ: 'build' (main) [proposed], left unchanged (the echo suggests 'built')
+PROPOSED                   H3678 3733 kissēʾ: 'throne'
+ALREADY HAS AN ENTRY       H3201 3200 yākōl: 'be able' (main) [proposed], left unchanged (agrees with the echo)
+ROOT MEMBER HAS AN ENTRY   H1980 1838: 'go' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3212 3210: 'go' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4191 4299: 'die' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4194 4302: 'death' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H4609 4764 maʿălâ: 'step'
+ROOT MEMBER HAS AN ENTRY   H5927 6284: 'go up' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5930 6287: 'olah' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H5944 6301 ʿălîyâ: 'roof-chamber'
+ROOT MEMBER USED ONCE      H5945 6302 ʿelyôn: no row
+CHOOSE THE WORD (ROOT)     H8585 9280 tĕʿālâ: 'water-course'
+ROOT MEMBER HAS AN ENTRY   H7725 8344: 'return' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H8666 9369 tĕšûbâ: 'return'
+ROOT MEMBER USED ONCE      H4612 4769 maʿămād: no row
+CHOOSE THE WORD (ROOT)     H5975 6334 ʿāmad: 'take one’s stand'
+CHOOSE THE WORD (ROOT)     H5982 6341 ʿammûd: 'pillar'
+ROOT MEMBER HAS AN ENTRY   H3898 3979: 'fought' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4421 4556: 'war' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H6086 6455: 'tree' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H2398 2293: 'miss' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H2400 2297 ḥaṭṭāʾ: no row
+ROOT MEMBER HAS AN ENTRY   H2403 2300: 'sin' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H3678 3733: כָּסָה
+CHOOSE THE WORD (ROOT)     H3680 3735 kāsâ: 'cover'
+ROOT MEMBER HAS AN ENTRY   H3899 3981: 'bread' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED TO ENTRY   H1129 907: 'build' [proposed] kept, rule added
+ROOT MEMBER HAS AN ENTRY   H6030 6397: 'answer' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H113 908: 'lord' [approved]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H730 7862: ארז
