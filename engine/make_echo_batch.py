@@ -25,8 +25,10 @@ How it works:
      marks it CHOOSE THE WORD.
   1b. Root echoes (root_echoes in the JSON, from scripture_motifs_v2's
      echoes.db): Strong's numbers that share a Hebrew root (go'el the verb
-     and ge'ullah the noun). Those that are a chapter key word, or that hold
-     a word of the Top findings lists, are taken. Each member gets a rule
+     and ge'ullah the noun). The first --roots of them (default 5, as on
+     the report's Top findings page; the JSON lists them with the most KJV
+     changes first), and any that hold a word of the Top findings lists,
+     are taken. A member used only once in the book gets no row of its own. Each member gets a rule
      tying it to the others (one English root for the family), added to its
      row; a member with no row yet gets one, with the lexicon gloss. A
      member whose glossary entry is still proposed and has no rule gets a
@@ -315,8 +317,9 @@ class BatchBuilder:
 
     COLUMNS = ["lemma_id", "sense", "category", "tier", "rendering", "allowed", "rule", "reason", "status"]
 
-    def __init__(self, echoes, finder, min_keepers, take_all=False):
+    def __init__(self, echoes, finder, min_keepers, take_all=False, roots=5):
         self.echoes = echoes
+        self.root_limit = roots
         self.finder = finder
         self.min_keepers = min_keepers
         # Without the Top findings lists in the file, every echo is looked at.
@@ -471,9 +474,9 @@ class BatchBuilder:
         and a row for a member that has none yet (unless the glossary
         already has it)."""
         by_key = {row["_key"]: row for row in self.rows}
-        for root in self.echoes.roots:
+        for number, root in enumerate(self.echoes.roots):
             members = [strongs_key(n) for n in root.get("strongs", [])]
-            wanted = root.get("key_word_of") or any(m in top for m in members)
+            wanted = number < self.root_limit or any(m in top for m in members)
             if not wanted:
                 continue
             if not root.get("confirmed", True):
@@ -524,6 +527,11 @@ class BatchBuilder:
                         self.report.append(f"ROOT MEMBER HAS AN ENTRY   {key} {lemma['lemma_id']}: {stored};"
                                            " left unchanged (approved, or it has a rule already)")
                     continue
+                uses = self.finder.uses_in_book(lemma["lemma_id"], key, book)
+                if uses < 2:
+                    self.report.append(f"ROOT MEMBER USED ONCE      {key} {lemma['lemma_id']}"
+                                       f" {lemma['translit'] or lemma['headword']}: no row")
+                    continue
                 rendering, _ = self._dictionary_forms(self._gloss_word(lemma["gloss"]), [], lemma["gloss"],
                                                       self.finder.pos.get(key, ""))
                 row = {"lemma_id": lemma["lemma_id"], "sense": "main", "category": "word", "tier": "",
@@ -559,13 +567,16 @@ def main():
     parser.add_argument("--out", required=True, help="CSV file to write")
     parser.add_argument("--all", action="store_true",
                         help="every hidden echo instead of the Top findings lists")
+    parser.add_argument("--roots", type=int, default=5,
+                        help="root echoes to take from the top of the list (default 5), besides those"
+                             " holding a Top findings word")
     parser.add_argument("--min-keepers", type=int, default=2,
                         help="with --all, propose only echoes kept by at least this many translations"
                              " (default 2)")
     args = parser.parse_args()
 
     builder = BatchBuilder(EchoList(args.echoes), LemmaFinder(args.source, args.project),
-                           args.min_keepers, take_all=args.all)
+                           args.min_keepers, take_all=args.all, roots=args.roots)
     builder.build()
     report = builder.write(args.out)
     report_path = os.path.splitext(args.out)[0] + "_report.txt"
