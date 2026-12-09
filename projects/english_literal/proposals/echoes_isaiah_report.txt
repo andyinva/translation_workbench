@@ -1,0 +1,85 @@
+Echoes file: /home/andrew/projects/translation_prep/output/Isaiah_echoes.json (Isaiah)
+20 proposal(s) written to projects/english_literal/proposals/echoes_isaiah.csv
+
+ALREADY HAS AN ENTRY       H7307 7870 rûaḥ: 'breath' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H2142 2016 zākar: 'remember' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H5493 5760 sûr: 'turn aside' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H5186 5425 nāṭâ: 'stretch out' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H5771 6092 ʿāwōn: 'iniquity' - no translation keeps one word; KJV: iniquity 1:4, 5:18, 6:7, 13:11, 14:21, 22:14, 26:21, 27:9, 30:13, 33:24, 40:2, 53:6, 57:17, 59:3, 64:9; iniquities 43:24, 50:1, 53:5, 53:11, 59:2, 59:12, 64:6, 64:7, 65:7, 65:7
+ALREADY HAS AN ENTRY       H3372 3384 yārēʾ: 'fear' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H582 6145 ʾĕnôš: 'man' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H3519 3549 kābôd: 'abundance' - no translation keeps one word; KJV: glory 3:8, 4:5, 6:3, 8:7, 10:3, 10:16, 10:18, 14:18, 16:14, 17:3, 17:4, 21:16, 22:18, 22:24, 35:2, 35:2, 40:5, 42:8, 42:12, 43:7, 48:11, 58:8, 59:19, 60:1, 60:2, 60:13, 61:6, 62:2, 66:11, 66:12, 66:18, 66:19, 66:19; glorious 4:2, 11:10, 22:23; honourable 5:13; gloriously 24:23
+ALREADY HAS AN ENTRY       H6666 7120 ṣĕdāqâ: 'righteousness' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H3220 3219 yām: 'sea' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H7965 8604 šālôm: 'shalom' (main) [proposed], left unchanged (the echo suggests 'completeness')
+ALREADY HAS AN ENTRY       H4639 4798 maʿăśeh: 'deed' (main) [proposed], left unchanged (the echo suggests 'work')
+ALREADY HAS AN ENTRY       H6664 7119 ṣedeq: 'rightness' (main) [proposed], left unchanged (the echo suggests 'righteousness')
+LEMMA CHOSEN BY USE        H4057: 4153 midbār (21 uses), 4152 midbār (0 uses); took 4153
+ALREADY HAS AN ENTRY       H4057 4153 midbār: 'wilderness' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H954 9472 bôš: 'ashamed'
+ALREADY HAS AN ENTRY       H216 2036 ʾôr: 'light' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H1350: 1176 gāʾal (23 uses), 1177 gĕʾûlay (1 uses); took 1176
+ALREADY HAS AN ENTRY       H1350 1176 gāʾal: 'goel' (main) [proposed], left unchanged (the echo suggests 'redeemer')
+PROPOSED                   H5104 5328 nāhār: 'river'
+ALREADY HAS AN ENTRY       H3824 3897 lēbāb: 'heart' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H6098 6470 ʿēṣâ: 'counsel'
+CHOOSE THE WORD (ROOT)     H4853 5046 maśśāʾ: 'utterance'
+ROOT MEMBER USED ONCE      H4858 5051 maśśāʾâ: no row
+ROOT MEMBER HAS AN ENTRY   H5375 5638: 'lift' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H5385 5648 nĕśûʾâ: no row
+ROOT MEMBER HAS AN ENTRY   H4608 4762: 'ascent' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4609 4764: 'step' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5927 6284: 'go up' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H5929 6285 ʿāleh: 'leaf'
+ROOT MEMBER HAS AN ENTRY   H5930 6287: 'olah' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5945 6302: 'high' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H8585 9280: 'water-course' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3427 3444: 'dwell' [approved], 'sit' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H4926 5134 mišmāʿ: no row
+ROOT MEMBER USED ONCE      H4928 5136 mišmaʿat: no row
+CHOOSE THE WORD (ROOT)     H8052 8699 šĕmûʿâ: 'report'
+ROOT MEMBER HAS AN ENTRY   H8085 8734: 'hear' [approved]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H8088 8737 šēmaʿ: 'hearing'
+ROOT MEMBER HAS AN ENTRY   H1980 1838: 'go' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3212 3210: 'go' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H3513 3543 kābēd: 'be heavy'
+CHOOSE THE WORD (ROOT)     H3514 3544 kōbed: 'weight'
+ROOT RULE ADDED TO ENTRY   H3515 3545: 'heavy' [proposed] kept, rule added
+ROOT RULE ADDED            H3519 3549: כָּבֵד
+ROOT MEMBER HAS AN ENTRY   H6662 7117: 'just' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H6663 7118: 'be just' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H6664 7119: 'rightness' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H6666 7120: 'righteousness' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7965 8604: 'shalom' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H7966 8605 šillûm: no row
+CHOOSE THE WORD (ROOT)     H7999 8639 šālēm: 'be complete'
+ROOT MEMBER USED ONCE      H8003 8645 šālēm: no row
+ROOT MEMBER USED ONCE      H8021 8666 šalmōn: no row
+ROOT MEMBER HAS AN ENTRY   H4294 4414: 'branch' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H4298 4418 muṭṭâ: no row
+ROOT MEMBER HAS AN ENTRY   H5186 5425: 'stretch out' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H7306 7869 rîaḥ: no row
+ROOT MEMBER HAS AN ENTRY   H7307 7870: 'breath' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H7371 7937 raḥat: no row
+ROOT RULE ADDED TO ENTRY   H5493 5760: 'turn aside' [proposed] kept, rule added
+CHOOSE THE WORD (ROOT)     H5627 5929 sārâ: 'turning aside'
+ROOT RULE ADDED TO ENTRY   H2142 2016: 'remember' [proposed] kept, rule added
+CHOOSE THE WORD (ROOT)     H2143 2017 zēker: 'remembrance'
+ROOT RULE ADDED TO ENTRY   H2145 2019: 'male' [proposed] kept, rule added
+ROOT MEMBER USED ONCE      H2146 2020 zikkārôn: no row
+CHOOSE THE WORD (ROOT)     H3289 3292 yāʿaṣ: 'advise'
+ROOT RULE ADDED            H6098 6470: יָעַץ
+ROOT MEMBER HAS AN ENTRY   H1350 1176: 'goel' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H5771 6092: עוה
+ROOT MEMBER HAS AN ENTRY   H215 2024: 'be light' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H216 2036: 'light' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H217 2045 ʾûr: 'flame'
+ROOT MEMBER USED ONCE      H219 2068 ʾôrâ: no row
+ROOT MEMBER USED ONCE      H3975 4064 mĕʾûrâ: no row
+ROOT MEMBER HAS AN ENTRY   H3372 3384: 'fear' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3373 3385: 'fearing' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3374 3386: 'fear' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4172 4276: 'fear' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H5102 5326 nāhar: no row
+ROOT RULE ADDED            H5104 5328: נָהַר
+ROOT MEMBER HAS AN ENTRY   H3220 3219: 'sea' [proposed]; left unchanged (approved, or it has a rule already)
