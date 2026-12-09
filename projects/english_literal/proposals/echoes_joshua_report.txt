@@ -1,0 +1,58 @@
+Echoes file: /home/andrew/projects/translation_prep/output/Joshua_echoes.json (Joshua)
+14 proposal(s) written to projects/english_literal/proposals/echoes_joshua.csv
+
+ALREADY HAS AN ENTRY       H1366 1193 gĕbûl: 'border' (main) [approved], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H3220 3219 yām: 'sea' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H3423 3440 yāraš: 'take possession of' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H3381 3394 yārad: 'come down' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H6828 7318 ṣāpôn: 'north' - no translation keeps one word; KJV: north 8:13, 11:2, 15:5, 15:6, 17:10, 18:5, 18:12, 18:12, 18:16, 18:17, 18:19; side 8:11, 15:10, 16:6, 17:9, 19:14, 19:27, 24:30; northward 13:3, 15:7, 15:8, 15:11, 17:10, 18:18, 18:19
+CHOOSE THE WORD            H4217 4329 mizrāḥ: 'place of sunrise' - no translation keeps one word; KJV: east 4:19, 11:3, 12:1, 12:3, 12:3, 16:1, 16:6, 17:10, 18:7, 19:13; eastward 11:8, 13:8, 13:27, 13:32, 16:6, 20:8; sunrising 1:15, 13:5, 19:12, 19:27, 19:34; rising 12:1; side 16:5
+ALREADY HAS AN ENTRY       H4264 4382 maḥăneh: 'camp' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H4940 5152 mišpāḥâ: 'clan' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H1285 1102 bĕrît: 'covenant' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H7291 7852 rādap: 'pursue'
+ALREADY HAS AN ENTRY       H5676 5983 ʿēber: 'region across' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H7130 7667 qereb: 'inward part' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H4421 4556 milḥāmâ: 'war'
+LEMMA CHOSEN BY USE        H3898: 3979 lāḥam (17 uses), 3980 lāḥam (0 uses); took 3979
+PROPOSED                   H3898 3979 lāḥam: 'fought'
+ALREADY HAS AN ENTRY       H3372 3384 yārēʾ: 'fear' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H2677 2618 ḥăṣî: 'half' - no translation keeps one word; KJV: half 1:12, 4:12, 8:33, 8:33, 12:2, 12:5, 12:6, 13:7, 13:25, 13:29, 13:29, 13:31, 13:31, 14:2, 14:3, 18:7, 21:5, 21:6, 21:27, 22:1, 22:7, 22:7, 22:9, 22:10, 22:11, 22:13, 22:15, 22:21; midst 10:13
+ALREADY HAS AN ENTRY       H68 7283 ʾeben: 'stone' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H7650 8262 šābaʿ: 'swore' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H8121 8775 šemeš: 'sun'
+ALREADY HAS AN ENTRY       H2205 2085 zāqēn: 'elders' (main) [proposed], left unchanged (agrees with the echo)
+ROOT MEMBER HAS AN ENTRY   H5892 6245: 'city' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H4569 4721 maʿăbārâ: no row
+CHOOSE THE WORD (ROOT)     H5669 5976 ʿābûr: 'produce'
+ROOT MEMBER HAS AN ENTRY   H5674 5981: 'pass' [approved], 'overstep' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5676 5983: 'region across' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3318 3330: 'go out' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H8444 9133 tôṣāʾâ: 'outgoing'
+ROOT MEMBER HAS AN ENTRY   H1366 1193: 'border' [approved]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H1367 1194 gĕbûlâ: 'border'
+ROOT MEMBER USED ONCE      H1379 1207 gābal: no row
+ROOT RULE ADDED TO ENTRY   H2022 1884: 'mountain' [proposed] kept, rule added
+CHOOSE THE WORD (ROOT)     H7621 8229 šĕbûʿâ: 'oath'
+ROOT MEMBER HAS AN ENTRY   H7637 8246: 'seventh' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7650 8262: 'swore' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7651 8263: 'seven' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3423 3440: 'take possession of' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3425 3442: 'a possession' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H3898 3979: לָחַם
+ROOT RULE ADDED            H4421 4556: לָחַם
+ROOT MEMBER HAS AN ENTRY   H3220 3219: 'sea' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H2583 2515: 'decline' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4264 4382: 'camp' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H7291 7852: רָדַף
+ROOT MEMBER USED ONCE      H249 2396 ʾezrāḥ: no row
+ROOT RULE ADDED            H4217 4329: זָרַח
+ROOT RULE ADDED            H6828 7318: צָפַן
+ROOT MEMBER USED ONCE      H6845 7336 ṣāpan: no row
+ROOT RULE ADDED TO ENTRY   H1285 1102: 'covenant' [proposed] kept, rule added
+CHOOSE THE WORD (ROOT)     H2204 2084 zāqēn: 'be old'
+ROOT MEMBER HAS AN ENTRY   H2205 2085: 'elders' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4940 5152: 'clan' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H2677 2618: חָצָה
+ROOT MEMBER USED ONCE      H4276 4396 maḥăṣît: no row
+ROOT MEMBER HAS AN ENTRY   H68 7283: 'stone' [proposed]; left unchanged (approved, or it has a rule already)
