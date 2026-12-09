@@ -1,0 +1,39 @@
+Echoes file: /home/andrew/projects/translation_prep/output/Amos_echoes.json (Amos)
+11 proposal(s) written to projects/english_literal/proposals/echoes_amos.csv
+
+ALREADY HAS AN ENTRY       H127 1085 ʾădāmâ: 'ground' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H34 3414 ʾebyôn: 'needy' (also: poor)
+CHOOSE THE WORD            H5066 5288 nāgaš: 'draw near' - no translation keeps one word; KJV: overtake 9:10, 9:13; offered 5:25; near 6:3
+CHOOSE THE WORD            H5128 5355 nûaʿ: 'quiver' - no translation keeps one word; KJV: wandered 4:8; wander 8:12; sift 9:9; sifted 9:9
+ALREADY HAS AN ENTRY       H319 3189 ʾaḥărît: 'after-part' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H1540 1380 gālâ: 'uncover' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H7130 7667 qereb: 'inward part' (main) [proposed], left unchanged (the echo suggests 'midst')
+ALREADY HAS AN ENTRY       H2015 1876 hāpak: 'turn' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H7892: 8526 šîr (4 uses), 8527 šîrâ (0 uses); took 8526
+ALREADY HAS AN ENTRY       H7892 8526 šîr: 'song' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H7701 8318 šōd: 'violence' (main) [proposed], left unchanged (the echo suggests 'spoiled')
+ALREADY HAS AN ENTRY       H3381 3394 yārad: 'come down' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H7019 7546 qayiṣ: 'summer' - no translation keeps one word; KJV: fruit 8:1, 8:2; summer 3:15
+ALREADY HAS AN ENTRY       H8127 8779 šēn: 'tooth' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H2282 2171 ḥag: 'chag' (in festival names) [proposed], left unchanged (the echo suggests 'festival')
+LEMMA CHOSEN BY USE        H7602: 8208 šāʾap (2 uses), 8207 šāʾap (0 uses); took 8208
+PROPOSED                   H7602 8208 šāʾap: 'pant' (also: they trample on)
+PROPOSED                   H6035 6403 ʿānāw: 'humble' (also: destitute away)
+LEMMA CHOSEN BY USE        H7628: 8235 šĕbî (2 uses), 8236 šābî (0 uses); took 8235
+PROPOSED                   H7628 8235 šĕbî: 'captivity' (also: taken away)
+ALREADY HAS AN ENTRY       H8074 8722 šāmēm: 'be desolated' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H5331 5588 nēṣaḥ: 'forever'
+CHOOSE THE WORD            H8248 8911 šāqâ: 'cause to drink water' - no translation keeps one word; KJV: drink 2:12; drowned 8:8
+ROOT MEMBER HAS AN ENTRY   H1473 1311: 'exile' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H1540 1380: 'uncover' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H1546 1385 gālût: 'exile'
+ROOT MEMBER HAS AN ENTRY   H7218 7771: 'head' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H7219 7773 rōʾš: no row
+CHOOSE THE WORD (ROOT)     H7225 7780 rēʾšît: 'beginning'
+ROOT MEMBER HAS AN ENTRY   H7725 8344: 'return' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5012 5234: 'prophesy' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5030 5252: 'spokesman' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H120 1006: 'man' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H127 1085: 'ground' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H7622 8230 šĕbît: no row
+ROOT RULE ADDED            H7628 8235: שָׁבָה
