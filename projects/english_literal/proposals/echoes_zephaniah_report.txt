@@ -1,0 +1,26 @@
+Echoes file: /home/andrew/projects/translation_prep/output/Zephaniah_echoes.json (Zephaniah)
+1 proposal(s) written to projects/english_literal/proposals/echoes_zephaniah.csv
+
+ALREADY HAS AN ENTRY       H1242 1053 bōqer: 'morning' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H7130 7667 qereb: 'inward part' (main) [proposed], left unchanged (the echo suggests 'midst')
+LEMMA CHOSEN BY USE        H6485: 6912 pāqad (5 uses), 6911 pāqad (0 uses), 6913 pĕqûdîm (0 uses); took 6912
+ALREADY HAS AN ENTRY       H6485 6912 pāqad: 'attend to' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H7611 8218 šĕʾērît: 'rest' (main) [proposed], left unchanged (the echo suggests 'remnant')
+ALREADY HAS AN ENTRY       H7138 7677 qārōb: 'near' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H622 6610 ʾāsap: 'gather' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H6908 7419 qābaṣ: 'gather' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H7462: 8056 rāʿâ (3 uses), 8055 bêt-ʿēqed hārōʿîm (0 uses), 8057 rāʿâ (0 uses), 8058 rāʿâ (0 uses); took 8056
+ALREADY HAS AN ENTRY       H7462 8056 rāʿâ: 'feed' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H3372 3384 yārēʾ: 'fear' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H4148 4250 mûsār: 'discipline' (main) [proposed], left unchanged (the echo suggests 'correction')
+ALREADY HAS AN ENTRY       H582 6145 ʾĕnôš: 'man' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H1368 1195 gibbôr: 'strong' (main) [proposed], left unchanged (agrees with the echo)
+ROOT MEMBER HAS AN ENTRY   H1471 1308: 'nation' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED TO ENTRY   H6035 6403: 'humble' [proposed] kept, rule added
+ROOT MEMBER USED ONCE      H6038 6406 ʿănāwâ: no row
+ROOT MEMBER USED ONCE      H6041 6410 ʿānî: no row
+ROOT MEMBER HAS AN ENTRY   H622 6610: 'gather' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4725 4904: 'standing-place' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H6965 7485: 'be established' [approved], 'rise' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7126 7664: 'come near' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7138 7677: 'near' [proposed]; left unchanged (approved, or it has a rule already)

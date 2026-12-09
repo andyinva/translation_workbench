@@ -1,0 +1,2 @@
+lemma_id,sense,category,tier,rendering,allowed,rule,reason,status
+6403,main,word,,humble,destitute away,"Root echo עָנָה: ʿānāw (H6035), ʿănāwâ (H6038), ʿānî (H6041), 3 uses in Zephaniah (KJV meek 2:3; meekness 2:3; afflicted 3:12). Keep one English root across these words (verb, noun and so on), so the reader hears the family.","Hidden echo in Amos: the same word 2 times, but the KJV varies its English (meek 2:7; poor 8:4). One English word throughout keeps the echo. Kept by: humble: LIT SLT; destitute away: NET. From translation_prep evaluate.py.",proposed
