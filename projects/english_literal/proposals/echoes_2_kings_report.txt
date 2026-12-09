@@ -1,0 +1,54 @@
+Echoes file: /home/andrew/projects/translation_prep/output/2_Kings_echoes.json (2 Kings)
+9 proposal(s) written to projects/english_literal/proposals/echoes_2_kings.csv
+
+ALREADY HAS AN ENTRY       H5493 5760 sûr: 'turn aside' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H2421 2321 ḥāyâ: 'live' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H113 908 ʾādôn: 'lord' (main) [approved], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H3381 3394 yārad: 'come down' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H4427: 4562 mālak (90 uses), 4563 mālak (0 uses); took 4562
+ALREADY HAS AN ENTRY       H4427 4562 mālak: 'be king' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H5612: 5914 sēper (44 uses), 5915 siprâ (0 uses); took 5914
+CHOOSE THE WORD            H5612 5914 sēper: 'missive' - no translation keeps one word; KJV: book 1:18, 8:23, 10:34, 12:19, 13:8, 13:12, 14:6, 14:15, 14:18, 14:28, 15:6, 15:11, 15:15, 15:21, 15:26, 15:31, 15:36, 16:19, 20:20, 21:17, 21:25, 22:8, 22:8, 22:10, 22:11, 22:13, 22:13, 22:16, 23:2, 23:3, 23:21, 23:24, 23:28, 24:5; letter 5:5, 5:6, 5:6, 5:7, 10:2, 10:6, 10:7, 19:14; letters 10:1, 20:12
+LEMMA CHOSEN BY USE        H899: 9412 beged (20 uses), 9411 beged (0 uses); took 9412
+ALREADY HAS AN ENTRY       H899 9412 beged: 'garment' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H2428 2328 ḥayil: 'strength' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H7812 8441 šāḥâ: 'bow down' (main) [approved], left unchanged (the echo suggests 'worship')
+ALREADY HAS AN ENTRY       H7901 8538 šākab: 'lie down' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H6242 6634 ʿeśrîm: 'twenty' (main) [approved], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H6912 7424 qābar: 'bury' (main) [approved], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H3898: 3979 lāḥam (12 uses), 3980 lāḥam (0 uses); took 3979
+ALREADY HAS AN ENTRY       H3898 3979 lāḥam: 'fought' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H5046 5270 nāgad: 'tell' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H4397 4529 malʾāk: 'messenger' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H7125 7663 qirʾâ: 'meet' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H5800: 6124 ʿāzab (11 uses), 6125 ʿāzab (0 uses); took 6124
+ALREADY HAS AN ENTRY       H5800 6124 ʿāzab: 'leave' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H3499: 3524 yeter (24 uses), 3525 yeter (0 uses); took 3524
+PROPOSED                   H3499 3524 yeter: 'rest'
+ALREADY HAS AN ENTRY       H2398 2293 ḥāṭāʾ: 'miss' (main) [proposed], left unchanged (the echo suggests 'sin')
+PROPOSED                   H3477 3502 yāšār: 'straight'
+ROOT MEMBER USED ONCE      H4608 4762 maʿăleh: no row
+ROOT MEMBER HAS AN ENTRY   H4609 4764: 'step' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5927 6284: 'go up' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5930 6287: 'olah' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5944 6301: 'roof-chamber' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H5945 6302 ʿelyôn: 'high'
+ROOT MEMBER HAS AN ENTRY   H8585 9280: 'water-course' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4191 4299: 'die' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4194 4302: 'death' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H1980 1838: 'go' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3212 3210: 'go' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H2416 2312: 'alive' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H2421 2321: 'live' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H5608 5910 sōpēr: 'enumerator'
+ROOT RULE ADDED            H5612 5914: סֵ֫פֶר
+CHOOSE THE WORD (ROOT)     H6900 7413 qĕburâ: 'grave'
+ROOT MEMBER HAS AN ENTRY   H6912 7424: 'bury' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H6913 7425: 'grave' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3381 3394: 'come down' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED TO ENTRY   H899 9412: 'garment' [proposed] kept, rule added
+ROOT MEMBER HAS AN ENTRY   H4397 4529: 'messenger' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H4399 4530 mĕlāʾkâ: 'occupation'
+ROOT MEMBER HAS AN ENTRY   H2428 2328: 'strength' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H3498 3523 yātar: 'remain over'
+ROOT RULE ADDED            H3499 3524: יָתַר
