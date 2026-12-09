@@ -1,0 +1,63 @@
+Echoes file: /home/andrew/projects/translation_prep/output/Deuteronomy_echoes.json (Deuteronomy)
+27 proposal(s) written to projects/english_literal/proposals/echoes_deuteronomy.csv
+
+CHOOSE THE WORD            H3423 3440 yāraš: 'take possession of' - no translation keeps one word; KJV: possess 1:8, 1:21, 1:39, 2:24, 2:31, 3:18, 3:20, 4:1, 4:5, 4:14, 4:22, 4:26, 5:31, 5:33, 6:1, 6:18, 7:1, 8:1, 9:1, 9:4, 9:5, 9:6, 9:23, 10:11, 11:8, 11:8, 11:10, 11:11, 11:23, 11:29, 11:31, 11:31, 12:1, 12:2, 12:29, 15:4, 17:14, 18:14, 19:2, 19:14, 21:1, 23:20, 25:19, 28:21, 28:63, 30:5, 30:16, 30:18, 31:3, 31:13, 32:47, 33:23; drive them out 9:3, 9:4, 9:5, 18:12; succeeded 2:12, 2:21, 2:22; possessed 3:12, 4:47, 30:5; inherit 2:31, 16:20; drive out 4:38, 11:23; succeedest 12:29, 19:1; dispossess 7:17; possessest 26:1; consume 28:42
+ALREADY HAS AN ENTRY       H127 1085 ʾădāmâ: 'ground' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H3372 3384 yārēʾ: 'fear' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H7130 7667 qereb: 'inward part' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H3190 3190 yāṭab: 'be good' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H3254 3256 yāsap: 'add' - no translation keeps one word; KJV: more 3:26, 5:22, 5:25, 13:11; add 4:2, 12:32, 19:9; henceforth 17:16, 19:20; exceed 25:3, 25:3; as 1:11; again 18:16; further 20:8; more again 28:68
+CHOOSE THE WORD            H312 3113 ʾaḥēr: 'another' - no translation keeps one word; KJV: other 5:7, 6:14, 7:4, 8:19, 11:16, 11:28, 13:2, 13:6, 13:13, 17:3, 18:20, 28:14, 28:36, 28:64, 29:26, 30:17, 31:18, 31:20; another 20:5, 20:6, 20:7, 24:2, 28:30, 28:32, 29:28
+ALREADY HAS AN ENTRY       H929 9443 bĕhēmâ: 'beast' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H5493 5760 sûr: 'turn aside'
+ALREADY HAS AN ENTRY       H5647 5951 ʿābad: 'work' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H68 7283 ʾeben: 'stone' - no translation keeps one word; KJV: stone 4:13, 4:28, 5:22, 9:9, 9:10, 9:11, 10:1, 10:3, 28:36, 28:64, 29:17; stones 8:9, 13:10, 17:5, 21:21, 22:21, 22:24, 27:2, 27:4, 27:5, 27:6, 27:8; weights 25:13, 25:13; weight 25:15
+PROPOSED                   H157 1410 ʾāhēb: 'love'
+PROPOSED                   H3824 3897 lēbāb: 'heart'
+ALREADY HAS AN ENTRY       H4639 4798 maʿăśeh: 'deed' (main) [proposed], left unchanged (the echo suggests 'work')
+PROPOSED                   H7650 8262 šābaʿ: 'swore'
+ALREADY HAS AN ENTRY       H784 8472 ʾēš: 'fire' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H8045 8691 šāmad: 'destroy'
+PROPOSED                   H2205 2085 zāqēn: 'elders'
+PROPOSED                   H8441 9130 tôʿēbah: 'abomination'
+ALREADY HAS AN ENTRY       H3201 3200 yākōl: 'be able' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD (ROOT)     H4687 4858 miṣwâ: 'commandment'
+ROOT RULE ADDED TO ENTRY   H6680 7140: 'command' [proposed] kept, rule added
+ROOT MEMBER HAS AN ENTRY   H5674 5981: 'pass' [approved], 'overstep' [approved]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H5676 5983 ʿēber: 'region across'
+CHOOSE THE WORD (ROOT)     H5680 5988 ʿibrî: 'hebrew'
+ROOT MEMBER USED ONCE      H4931 5140 mišmeret: no row
+ROOT MEMBER HAS AN ENTRY   H8104 8756: 'keep' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H3423 3440: יָרַשׁ
+CHOOSE THE WORD (ROOT)     H3425 3442 yĕruššâ: 'a possession'
+ROOT MEMBER USED ONCE      H4181 4287 môrāšâ: no row
+CHOOSE THE WORD (ROOT)     H8492 9183 tîrôš: 'must'
+ROOT MEMBER USED ONCE      H5782 6104 ʿûr: no row
+ROOT MEMBER HAS AN ENTRY   H5892 6245: 'city' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7620 8228: 'Shavuot' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H7621 8229 šĕbûʿâ: no row
+CHOOSE THE WORD (ROOT)     H7637 8246 šĕbîʿî: 'seventh'
+ROOT RULE ADDED            H7650 8262: שֶׁ֫בַע
+ROOT MEMBER HAS AN ENTRY   H7651 8263: 'seven' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H7657 8269 šibʿîm: no row
+CHOOSE THE WORD (ROOT)     H309 3080 ʾāḥar: 'to remain behind'
+ROOT RULE ADDED            H312 3113: אָחַר
+CHOOSE THE WORD (ROOT)     H314 3134 ʾaḥărôn: 'coming after'
+CHOOSE THE WORD (ROOT)     H319 3189 ʾaḥărît: 'after-part'
+ROOT RULE ADDED TO ENTRY   H3372 3384: 'fear' [proposed] kept, rule added
+CHOOSE THE WORD (ROOT)     H3373 3385 yārēʾ: 'fearing'
+ROOT MEMBER USED ONCE      H3374 3386 yirʾâ: no row
+CHOOSE THE WORD (ROOT)     H4172 4276 môrāʾ: 'fear'
+ROOT RULE ADDED TO ENTRY   H7130 7667: 'inward part' [proposed] kept, rule added
+ROOT RULE ADDED            H8441 9130: תעב
+CHOOSE THE WORD (ROOT)     H8581 9276 taʿāb: 'loathe'
+CHOOSE THE WORD (ROOT)     H3820 3892 lēb: 'inner man'
+ROOT RULE ADDED            H3824 3897: לבב
+ROOT RULE ADDED            H68 7283: אֶ֫בֶן
+ROOT RULE ADDED            H157 1410: אָהֵב
+ROOT MEMBER USED ONCE      H160 1442 ʾahăbâ: no row
+ROOT RULE ADDED            H8045 8691: שָׁמַד
+ROOT MEMBER HAS AN ENTRY   H784 8472: 'fire' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H799 8627 ʾešdāt: no row
+ROOT MEMBER HAS AN ENTRY   H801 8652: 'an offering made by fire' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H2205 2085: זקן
