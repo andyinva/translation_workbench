@@ -13,9 +13,25 @@ echoes file also lists the translations that keep one English word every
 time. A fixed glossary rendering keeps the echo in this translation.
 
 How it works:
-  1. EchoList reads the JSON file and keeps the echoes that at least
-     --min-keepers translations keep (default 2). Echoes with a note (for
-     example a possible homograph) are not proposed; the report shows them.
+  1. EchoList reads the JSON file. By default it takes the two hidden echo
+     lists of the report's Top findings page (top_echoes in the JSON): the
+     echoes every translation loses (go'el, chayil in Ruth) and those some
+     translations keep (wing, uncover, cling). With --all it takes every
+     hidden echo kept by at least --min-keepers translations (default 2),
+     as before. Echoes with a note (for example a possible homograph) are
+     not proposed; the report shows them.
+     An echo no translation keeps has no English word to copy. It is still
+     proposed, with the lexicon gloss as a starting word, and the report
+     marks it CHOOSE THE WORD.
+  1b. Root echoes (root_echoes in the JSON, from scripture_motifs_v2's
+     echoes.db): Strong's numbers that share a Hebrew root (go'el the verb
+     and ge'ullah the noun). Those that are a chapter key word, or that hold
+     a word of the Top findings lists, are taken. Each member gets a rule
+     tying it to the others (one English root for the family), added to its
+     row; a member with no row yet gets one, with the lexicon gloss. A
+     member whose glossary entry is still proposed and has no rule gets a
+     row repeating that entry with the rule added, so loading changes only
+     the rule. Approved entries are never touched.
   2. LemmaFinder looks up each Strong's number in the source database.
        - one lemma has the number: it is used
        - several lemmas share it (H7704 sadeh / saday): the one used most in
@@ -235,6 +251,10 @@ class EchoList:
             data = json.load(handle)
         self.book = data.get("book", "")
         self.echoes = data.get("echoes", [])
+        # Present in files from evaluate.py after the Top findings page was
+        # added; older files have neither.
+        self.top = data.get("top_echoes") or {}
+        self.roots = data.get("root_echoes") or []
         self.path = path
 
     def book_number(self):
@@ -286,7 +306,7 @@ class LemmaFinder:
     def existing(self, lemma_id):
         """Every stored glossary row for this lemma (any sense)."""
         return self.project.execute(
-            "SELECT sense_label, rendering, status FROM glossary WHERE lemma_id = ?",
+            "SELECT * FROM glossary WHERE lemma_id = ?",
             (lemma_id,)).fetchall()
 
 
@@ -295,10 +315,12 @@ class BatchBuilder:
 
     COLUMNS = ["lemma_id", "sense", "category", "tier", "rendering", "allowed", "rule", "reason", "status"]
 
-    def __init__(self, echoes, finder, min_keepers):
+    def __init__(self, echoes, finder, min_keepers, take_all=False):
         self.echoes = echoes
         self.finder = finder
         self.min_keepers = min_keepers
+        # Without the Top findings lists in the file, every echo is looked at.
+        self.take_all = take_all or not echoes.top
         self.rows = []
         self.report = []
 
@@ -363,6 +385,7 @@ class BatchBuilder:
     def build(self):
         """Go through every echo and fill self.rows and self.report."""
         book = self.echoes.book_number()
+        top = {strongs_key(n): group for group, nums in self.echoes.top.items() for n in nums}
         for echo in self.echoes.echoes:
             key = strongs_key(echo.get("strongs"))
             keepers = echo.get("keep_one_word", {})
@@ -370,7 +393,9 @@ class BatchBuilder:
             kept = "; ".join(f"{label}: {' '.join(codes)}" for label, codes in keepers.items())
             if key is None:
                 continue
-            if n_keepers < self.min_keepers:
+            if not self.take_all and key not in top:
+                continue        # not on the Top findings lists
+            if self.take_all and n_keepers < self.min_keepers:
                 self.report.append(f"TOO FEW KEEPERS ({n_keepers})        {key}: {kept}")
                 continue
             if echo.get("note"):
@@ -393,7 +418,12 @@ class BatchBuilder:
                 self.report.append(f"LEMMA CHOSEN BY USE        {key}: {names}; took {chosen['lemma_id']}")
             lemma_id = chosen["lemma_id"]
             name = chosen["translit"] or chosen["headword"]
-            rendering, allowed, check = self._choose(keepers, chosen["gloss"])
+            lost = not keepers
+            if lost:
+                # No translation keeps one word: the gloss is only a start.
+                rendering, allowed, check = self._gloss_word(chosen["gloss"]), [], True
+            else:
+                rendering, allowed, check = self._choose(keepers, chosen["gloss"])
             rendering, allowed = self._dictionary_forms(rendering, allowed, chosen["gloss"],
                                                         self.finder.pos.get(key, ""))
             old = self.finder.existing(lemma_id)
@@ -407,23 +437,111 @@ class BatchBuilder:
                 continue
             reason = (f"Hidden echo in {self.echoes.book}: the same word {echo.get('uses')} times, but the"
                       f" KJV varies its English ({self._kjv_text(echo.get('kjv', {}))}). One English"
-                      f" word throughout keeps the echo. Kept by: {kept}. From translation_prep"
-                      " evaluate.py.")
+                      " word throughout keeps the echo. "
+                      + (f"Kept by: {kept}." if kept else
+                         "No translation keeps one word; the lexicon gloss is a starting point, so"
+                         " choose the word before approving.")
+                      + " From translation_prep evaluate.py.")
             self.rows.append({
                 "lemma_id": lemma_id, "sense": "main", "category": "word", "tier": "",
                 "rendering": rendering, "allowed": "; ".join(allowed),
-                "rule": "", "reason": reason, "status": "proposed"})
+                "rule": "", "reason": reason, "status": "proposed", "_key": key})
+            if lost:
+                label = "CHOOSE THE WORD            "
+            elif check:
+                label = "CHECK THE RENDERING        "
+            else:
+                label = "PROPOSED                   "
             self.report.append(
-                (f"CHECK THE RENDERING        " if check else f"PROPOSED                   ")
-                + f"{key} {lemma_id} {name}: '{rendering}'"
+                label + f"{key} {lemma_id} {name}: '{rendering}'"
                 + (f" (also: {', '.join(allowed)})" if allowed else "")
-                + (" - the keeping translations use different words" if check else ""))
+                + (" - no translation keeps one word; KJV: " + self._kjv_text(echo.get("kjv", {}))
+                   if lost else "")
+                + (" - the keeping translations use different words" if check and not lost else ""))
+        self._add_roots(book, top)
+
+    @staticmethod
+    def _gloss_word(gloss):
+        """The first word or phrase of a lexicon gloss ('redeem' from
+        'redeem; act as kinsman')."""
+        return gloss.split(",")[0].split(";")[0].strip().lower()
+
+    def _add_roots(self, book, top):
+        """Root echoes: add a rule tying each family's members together,
+        and a row for a member that has none yet (unless the glossary
+        already has it)."""
+        by_key = {row["_key"]: row for row in self.rows}
+        for root in self.echoes.roots:
+            members = [strongs_key(n) for n in root.get("strongs", [])]
+            wanted = root.get("key_word_of") or any(m in top for m in members)
+            if not wanted:
+                continue
+            if not root.get("confirmed", True):
+                self.report.append(f"ROOT NOT CONFIRMED         {root.get('root')} {' '.join(members)}:"
+                                   " linked by Strong's only, not proposed")
+                continue
+            names = []
+            found = []
+            for key in members:
+                lemmas = self.finder.lemmas(key)
+                if not lemmas:
+                    continue
+                lemma = max(lemmas, key=lambda l: self.finder.uses_in_book(l["lemma_id"], key, book))
+                found.append((key, lemma))
+                names.append(f"{lemma['translit'] or lemma['headword']} ({key})")
+            if not found:
+                continue
+            where = ("key word of " + ", ".join(root["key_word_of"]) + "; ") if root.get("key_word_of") else ""
+            rule = (f"Root echo {root.get('root')}: {', '.join(names)}, {root.get('uses')} uses in"
+                    f" {self.echoes.book} ({where}KJV {self._kjv_text(root.get('kjv', {}))})."
+                    + (" Keep one English word for every use." if len(found) == 1 else
+                       " Keep one English root across these words (verb, noun and so on), so the"
+                       " reader hears the family."))
+            for key, lemma in found:
+                if key in by_key:
+                    row = by_key[key]
+                    row["rule"] = rule
+                    self.report.append(f"ROOT RULE ADDED            {key} {lemma['lemma_id']}: {root.get('root')}")
+                    continue
+                old = self.finder.existing(lemma["lemma_id"])
+                if old:
+                    main = next((r for r in old if r["sense_label"] == "main"), None)
+                    if main is not None and main["status"] == "proposed" and not main["rule"]:
+                        # A proposed entry with no rule yet: the row repeats
+                        # it as stored and adds the root rule, so loading
+                        # changes the rule only (and the decision log says so).
+                        row = {"lemma_id": lemma["lemma_id"], "sense": "main",
+                               "category": main["category"], "tier": main["tier"] or "",
+                               "rendering": main["rendering"], "allowed": main["allowed_variants"] or "",
+                               "rule": rule, "reason": main["reason"] or "",
+                               "status": "proposed", "_key": key}
+                        self.rows.append(row)
+                        by_key[key] = row
+                        self.report.append(f"ROOT RULE ADDED TO ENTRY   {key} {lemma['lemma_id']}:"
+                                           f" '{main['rendering']}' [proposed] kept, rule added")
+                    else:
+                        stored = ", ".join(f"'{r['rendering']}' [{r['status']}]" for r in old)
+                        self.report.append(f"ROOT MEMBER HAS AN ENTRY   {key} {lemma['lemma_id']}: {stored};"
+                                           " left unchanged (approved, or it has a rule already)")
+                    continue
+                rendering, _ = self._dictionary_forms(self._gloss_word(lemma["gloss"]), [], lemma["gloss"],
+                                                      self.finder.pos.get(key, ""))
+                row = {"lemma_id": lemma["lemma_id"], "sense": "main", "category": "word", "tier": "",
+                       "rendering": rendering, "allowed": "", "rule": rule,
+                       "reason": (f"Root echo in {self.echoes.book} (from scripture_motifs_v2 echoes.db"
+                                  " via translation_prep). The lexicon gloss is a starting point; choose"
+                                  " the word so it matches the rest of the family before approving."),
+                       "status": "proposed", "_key": key}
+                self.rows.append(row)
+                by_key[key] = row
+                self.report.append(f"CHOOSE THE WORD (ROOT)     {key} {lemma['lemma_id']}"
+                                   f" {lemma['translit'] or lemma['headword']}: '{rendering}'")
 
     def write(self, out_path):
         """Write the CSV (only when there are rows) and return the report text."""
         if self.rows:
             with open(out_path, "w", encoding="utf-8", newline="") as handle:
-                writer = csv.DictWriter(handle, fieldnames=self.COLUMNS)
+                writer = csv.DictWriter(handle, fieldnames=self.COLUMNS, extrasaction="ignore")
                 writer.writeheader()
                 writer.writerows(self.rows)
         lines = [f"Echoes file: {self.echoes.path} ({self.echoes.book})",
@@ -439,11 +557,15 @@ def main():
     parser.add_argument("--source", required=True, help="path to source_texts.db")
     parser.add_argument("--project", required=True, help="path to project.db (read only)")
     parser.add_argument("--out", required=True, help="CSV file to write")
+    parser.add_argument("--all", action="store_true",
+                        help="every hidden echo instead of the Top findings lists")
     parser.add_argument("--min-keepers", type=int, default=2,
-                        help="propose only echoes kept by at least this many translations (default 2)")
+                        help="with --all, propose only echoes kept by at least this many translations"
+                             " (default 2)")
     args = parser.parse_args()
 
-    builder = BatchBuilder(EchoList(args.echoes), LemmaFinder(args.source, args.project), args.min_keepers)
+    builder = BatchBuilder(EchoList(args.echoes), LemmaFinder(args.source, args.project),
+                           args.min_keepers, take_all=args.all)
     builder.build()
     report = builder.write(args.out)
     report_path = os.path.splitext(args.out)[0] + "_report.txt"

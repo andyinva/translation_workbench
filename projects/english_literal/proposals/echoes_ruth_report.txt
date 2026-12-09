@@ -1,49 +1,36 @@
-Echoes file: /home/andrew/projects/translation_prep/output/Ruth_echoes.json (Ruth)
-20 proposal(s) written to ../projects/english_literal/proposals/echoes_ruth.csv
+Echoes file: ../translation_prep/output/Ruth_echoes.json (Ruth)
+19 proposal(s) written to projects/english_literal/proposals/echoes_ruth.csv
 
+LEMMA CHOSEN BY USE        H1350: 1176 gāʾal (21 uses), 1177 gĕʾûlay (0 uses); took 1176
+ALREADY HAS AN ENTRY       H1350 1176 gāʾal: 'goel' (main) [proposed], left unchanged (the echo suggests 'redeem')
 LEMMA CHOSEN BY USE        H7704: 8322 śādeh (16 uses), 8321 śāday (0 uses); took 8322
 ALREADY HAS AN ENTRY       H7704 8322 śādeh: 'field' (main) [approved], left unchanged (agrees with the echo)
-TOO FEW KEEPERS (1)        H7725: turn back: SLT
-TOO FEW KEEPERS (1)        H5291: maidens: SLT
-TOO FEW KEEPERS (1)        H7121: call: SLT
-TOO FEW KEEPERS (1)        H5046: was announced to: SLT
-TOO FEW KEEPERS (1)        H3212: go: LEB
-TOO FEW KEEPERS (1)        H5414: gave: SLT
-CHECK THE RENDERING        H5288 5539 naʿar: 'boy' (also: man, servant) - the keeping translations use different words
-LEMMA CHOSEN BY USE        H5869: 6206 ʿayin (4 uses), 6207 ʿayin (0 uses); took 6206
-ALREADY HAS AN ENTRY       H5869 6206 ʿayin: 'eye' (main) [approved], left unchanged (agrees with the echo)
+PROPOSED                   H5291 5543 naʿărâ: 'maiden'
 CHECK THE RENDERING        H1692 1540 dābaq: 'cling' (also: adhere, cleave) - the keeping translations use different words
-ALREADY HAS AN ENTRY       H6680 7140 ṣāwâ: 'command' (main) [proposed], left unchanged (agrees with the echo)
-TOO FEW KEEPERS (1)        H2896: good: SLT
-ALREADY HAS AN ENTRY       H8034 8680 šēm: 'name' (main) [proposed], left unchanged (agrees with the echo)
-TOO FEW KEEPERS (1)        H8147: two: SLT
-PROPOSED                   H7069 7600 qānâ: 'buy'
-CHECK THE RENDERING        H1637 1482 gōren: 'threshing-floor' (also: grain floor) - the keeping translations use different words
-ALREADY HAS AN ENTRY       H8179 8837 šaʿar: 'gate' (main) [approved], left unchanged (agrees with the echo)
-TOO FEW KEEPERS (1)        H3318: went forth: DRC
-TOO FEW KEEPERS (1)        H3915: tonight: NET
-PROPOSED                   H2580 2512 ḥēn: 'favour' (also: grace, favor, find favor)
+CHOOSE THE WORD            H2428 2328 ḥayil: 'strength' - no translation keeps one word; KJV: wealth 2:1; virtuous 3:11; worthily 4:11
+CHOOSE THE WORD            H3190 3190 yāṭab: 'be good' - no translation keeps one word; KJV: well 3:1; merry 3:7; shewed 3:10
+PROPOSED                   H5046 5270 nāgad: 'tell' (also: announce, declareth)
 LEMMA CHOSEN BY USE        H3885: 3964 lûn (3 uses), 3965 lûn (0 uses); took 3964
 PROPOSED                   H3885 3964 lûn: 'stay' (also: lodge, take your rest, live)
-ALREADY HAS AN ENTRY       H1697 1544 dābār: 'word' (main) [proposed], 'thing' (thing) [proposed], left unchanged (the echo suggests 'matter')
 PROPOSED                   H1540 1380 gālâ: 'uncover'
-LEMMA CHOSEN BY USE        H5234: 5478 nākar (3 uses), 5479 nākar (0 uses); took 5478
-CHECK THE RENDERING        H5234 5478 nākar: 'regard' (also: recognize, discern) - the keeping translations use different words
-TOO FEW KEEPERS (1)        H2617: will do mercy: SLT
-TOO FEW KEEPERS (1)        H6030: answered: ROT
-PROPOSED                   H4940 5152 mišpāḥâ: 'family' (also: clan, kindred)
-PROPOSED                   H8025 8670 šālap: 'draw off' (also: remove)
-PROPOSED                   H3381 3394 yārad: 'go down'
-PROPOSED                   H251 2422 ʾāḥ: 'brother' (also: relative)
-PROPOSED                   H8199 8861 šāpaṭ: 'judge'
-PROPOSED                   H312 3113 ʾaḥēr: 'another'
-PROPOSED                   H3498 3523 yātar: 'leave'
-LEMMA CHOSEN BY USE        H3820: 3892 lēb (2 uses), 3893 lēb qāmāy (0 uses); took 3892
-PROPOSED                   H3820 3892 lēb: 'heart'
-PROPOSED                   H8198 8860 šipḥâ: 'servant' (also: handmaid)
-CHECK THE RENDERING        H1353 1180 gĕʾullâ: 'kin' (also: right, kinsman redemption) - the keeping translations use different words
+LEMMA CHOSEN BY USE        H2617: 2553 ḥesed (3 uses), 2554 ḥesed (0 uses); took 2553
+PROPOSED                   H2617 2553 ḥesed: 'mercy'
+PROPOSED                   H3206 3204 yeled: 'child'
 PROPOSED                   H3671 3728 kānāp: 'wing'
-PROPOSED                   H7453 8043 rēaʿ: 'neighbour'
-TOO FEW KEEPERS (1)        H2513: an allotment: DBT
-TOO FEW KEEPERS (1)        H3966: greatly and: CPD
-TOO FEW KEEPERS (1)        H4843: is bitter to: SLT
+LEMMA CHOSEN BY USE        H2513: 2426 ḥelqâ (2 uses), 2427 ḥelqâ (0 uses); took 2426
+PROPOSED                   H2513 2426 ḥelqâ: 'allotment'
+CHOOSE THE WORD            H582 6145 ʾĕnôš: 'man' - no translation keeps one word; KJV: husbands 1:11; men 4:2
+CHOOSE THE WORD            H7138 7677 qārōb: 'near' - no translation keeps one word; KJV: kin 2:20; nearer 3:12
+ROOT MEMBER HAS AN ENTRY   H1350 1176: 'goel' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H1353 1180 gĕʾullâ: 'kin'
+ROOT MEMBER HAS AN ENTRY   H3205 3203: 'bear' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H3206 3204: יָלַד
+CHOOSE THE WORD (ROOT)     H4138 4239 môledet: 'kindred'
+CHOOSE THE WORD (ROOT)     H8435 9122 tôlēdôt: 'generation'
+CHOOSE THE WORD (ROOT)     H5288 5539 naʿar: 'boy'
+ROOT RULE ADDED            H5291 5543: נער
+ROOT MEMBER HAS AN ENTRY   H7704 8322: 'field' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7725 8344: 'return' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H1980 1838 hālak: 'go'
+ROOT MEMBER HAS AN ENTRY   H3212 3210: 'go' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED TO ENTRY   H8034 8680: 'name' [proposed] kept, rule added
