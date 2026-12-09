@@ -1,0 +1,55 @@
+Echoes file: /home/andrew/projects/translation_prep/output/1_Chronicles_echoes.json (1 Chronicles)
+9 proposal(s) written to projects/english_literal/proposals/echoes_1_chronicles.csv
+
+ALREADY HAS AN ENTRY       H4421 4556 milḥāmâ: 'war' (main) [proposed], left unchanged (the echo suggests 'battle')
+CHOOSE THE WORD            H1368 1195 gibbôr: 'strong' - no translation keeps one word; KJV: men 7:2, 7:9, 7:40, 9:13, 11:10, 11:11, 11:26, 12:1, 12:8, 12:21, 12:25, 19:8, 26:6, 26:31, 28:1, 29:24; mighty 1:10, 5:24, 7:7, 7:11, 8:40, 12:28, 12:30, 27:6; mighties 11:12, 11:24; valiant 7:5; chief 9:26; mightiest 11:19; man 12:4
+ALREADY HAS AN ENTRY       H3627 3677 kĕlî: 'vessel' (main) [proposed], left unchanged (the echo suggests 'article')
+ALREADY HAS AN ENTRY       H2428 2328 ḥayil: 'strength' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H6242 6634 ʿeśrîm: 'twenty' (main) [approved], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H4427: 4562 mālak (27 uses), 4563 mālak (0 uses); took 4562
+ALREADY HAS AN ENTRY       H4427 4562 mālak: 'be king' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H4557 4708 mispār: 'number' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H5656 5961 ʿăbōdâ: 'service' (main) [proposed], left unchanged (the echo suggests 'labour')
+ALREADY HAS AN ENTRY       H5057 5279 nāgîd: 'leader' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H4438 4571 malkût: 'kingdom'
+ALREADY HAS AN ENTRY       H4399 4530 mĕlāʾkâ: 'occupation' (main) [proposed], left unchanged (the echo suggests 'work')
+PROPOSED                   H7970 8610 šĕlōšîm: 'thirty'
+PROPOSED                   H7223 7778 riʾšôn: 'first'
+LEMMA CHOSEN BY USE        H7704: 8322 śādeh (8 uses), 8321 śāday (0 uses); took 8322
+ALREADY HAS AN ENTRY       H7704 8322 śādeh: 'field' (main) [approved], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H8145 8795 šēnî: 'second' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H582 6145 ʾĕnôš: 'man' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H1288 1105 bārak: 'kneel' (main) [proposed], left unchanged (the echo suggests 'bless')
+ALREADY HAS AN ENTRY       H2677 2618 ḥăṣî: 'half' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H5439 5707 sābîb: 'around' (main) [approved], left unchanged (the echo suggests 'circuit')
+PROPOSED                   H8334 9008 šārat: 'serve'
+CHOOSE THE WORD (ROOT)     H7218 7771 rōʾš: 'head'
+ROOT RULE ADDED            H7223 7778: רֹאשׁ
+ROOT MEMBER HAS AN ENTRY   H3205 3203: 'bear' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3211 3209: 'born' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H8435 9122: 'generation' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H251 2422: 'brother' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H269 2636: 'sister' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H279 2767 ʾăḥîʾām: no row
+ROOT MEMBER HAS AN ENTRY   H5647 5951: 'work' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5650 5954: 'servant' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5656 5961: 'service' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4609 4764: 'step' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5927 6284: 'go up' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5930 6287: 'olah' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5944 6301: 'roof-chamber' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5945 6302: 'high' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3898 3979: 'fought' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4421 4556: 'war' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H1368 1195: גָּבַר
+CHOOSE THE WORD (ROOT)     H1369 1196 gĕbûrâ: 'strength'
+ROOT MEMBER USED ONCE      H1396 1227 gābar: no row
+CHOOSE THE WORD (ROOT)     H1397 1228 geber: 'man'
+ROOT MEMBER HAS AN ENTRY   H4397 4529: 'messenger' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4399 4530: 'occupation' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3615 3663: 'be complete' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3627 3677: 'vessel' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED TO ENTRY   H4557 4708: 'number' [proposed] kept, rule added
+ROOT MEMBER HAS AN ENTRY   H5608 5910: 'enumerator' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5612 5914: 'missive' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H2428 2328: 'strength' [proposed]; left unchanged (approved, or it has a rule already)
