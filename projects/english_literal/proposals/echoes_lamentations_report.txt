@@ -1,0 +1,34 @@
+Echoes file: /home/andrew/projects/translation_prep/output/Lamentations_echoes.json (Lamentations)
+9 proposal(s) written to projects/english_literal/proposals/echoes_lamentations.csv
+
+ALREADY HAS AN ENTRY       H341 3426 ʾāyab: 'be hostile to' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H6862: 7358 ṣar (9 uses), 7356 ṣar (0 uses), 7357 ṣar (0 uses), 7359 ṣar (0 uses); took 7358
+CHOOSE THE WORD            H6862 7358 ṣar: 'adversary' - no translation keeps one word; KJV: adversaries 1:5, 1:7, 1:17, 2:17; adversary 1:10, 2:4, 4:12; enemy 1:5, 1:7
+ALREADY HAS AN ENTRY       H7291 7852 rādap: 'pursue' (main) [proposed], left unchanged (the echo suggests 'pursuer')
+ALREADY HAS AN ENTRY       H5771 6092 ʿāwōn: 'iniquity' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H3381 3394 yārad: 'come down' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H3615 3663 kālâ: 'be complete' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H1540 1380 gālâ: 'uncover' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H639 6806 ʾap: 'anger' (anger) [proposed], 'nose' (main) [proposed], left unchanged (the echo suggests 'nostril')
+PROPOSED                   H1330 1151 bĕtûlâ: 'virgin'
+ALREADY HAS AN ENTRY       H2351 2245 ḥûṣ: 'the outside' (main) [proposed], left unchanged (the echo suggests 'street')
+ALREADY HAS AN ENTRY       H2205 2085 zāqēn: 'elders' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H5027 5249 nābaṭ: 'look' - no translation keeps one word; KJV: consider 1:11, 2:20, 5:1; behold 1:12, 3:63; regard 4:16
+ALREADY HAS AN ENTRY       H7667 8280 šeber: 'breaking' (main) [proposed], left unchanged (the echo suggests 'destruction')
+LEMMA CHOSEN BY USE        H5953: 6310 ʿālal (5 uses), 6311 ʿālal (0 uses), 6312 ʿālal (0 uses), 6313 ʿālal (0 uses); took 6310
+PROPOSED                   H5953 6310 ʿālal: 'afflict'
+CHOOSE THE WORD            H2015 1876 hāpak: 'turn' - no translation keeps one word; KJV: turned 1:20, 5:2, 5:15; turneth 3:3; overthrown 4:6
+PROPOSED                   H6106 6482 ʿeṣem: 'bone'
+PROPOSED                   H1869 1723 dārak: 'trodden' (also: trod)
+ALREADY HAS AN ENTRY       H7458 8048 rāʿāb: 'famine' (main) [proposed], left unchanged (the echo suggests 'hunger')
+ALREADY HAS AN ENTRY       H7665 8278 šābar: 'break' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H2821 2800 ḥāšak: 'be or grow dark' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD (ROOT)     H4013 4103 mibṣār: 'fortification'
+ROOT RULE ADDED            H6862 7358: בָּצַר
+ROOT MEMBER HAS AN ENTRY   H341 3426: 'be hostile to' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7665 8278: 'break' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7667 8280: 'breaking' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5315 5570: 'soul' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H2896 2882: 'good' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5771 6092: 'iniquity' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED TO ENTRY   H2351 2245: 'the outside' [proposed] kept, rule added
