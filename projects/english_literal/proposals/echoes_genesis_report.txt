@@ -1,0 +1,214 @@
+Echoes file: /home/andrew/projects/translation_prep/output/Genesis_echoes.json (Genesis)
+119 proposal(s) written to ../projects/english_literal/proposals/echoes_genesis.csv
+
+TOO FEW KEEPERS (1)        H113: lord: YLT
+TOO FEW KEEPERS (1)        H7451: evil: SLT
+ALREADY HAS AN ENTRY       H8064 8712 šāmayim: 'heavens' (main) [approved], left unchanged (agrees with the echo)
+TOO FEW KEEPERS (1)        H2617: kindness: SLT
+PROPOSED                   H1320 1141 bāśār: 'flesh'
+TOO FEW KEEPERS (1)        H5493: turneth aside: YLT
+PROPOSED                   H7430 8012 rāmaś: 'move' (also: creep)
+PROPOSED                   H5739 6057 ʿēder: 'flock' (also: drove)
+TOO FEW KEEPERS (1)        H8071: garments: SLT
+PROPOSED                   H1277 1093 bārîʾ: 'fat'
+LEMMA CHOSEN BY USE        H7489: 8085 rāʿaʿ (9 uses), 8086 rāʿaʿ (0 uses); took 8085
+PROPOSED                   H7489 8085 rāʿaʿ: 'evil'
+ALREADY HAS AN ENTRY       H1129 907 bānâ: 'build' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H2026 1888 hārag: 'kill' (also: slay)
+PROPOSED                   H2145 2019 zākār: 'male'
+PROPOSED                   H2580 2512 ḥēn: 'favour' (also: grace)
+LEMMA CHOSEN BY USE        H3820: 3892 lēb (13 uses), 3893 lēb qāmāy (0 uses); took 3892
+PROPOSED                   H3820 3892 lēb: 'heart'
+TOO FEW KEEPERS (1)        H3220: sea: SLT
+ALREADY HAS AN ENTRY       H4503 4646 minḥâ: 'minchah' (main) [proposed], left unchanged (the echo suggests 'present')
+TOO FEW KEEPERS (1)        H5221: smote: ROT
+ALREADY HAS AN ENTRY       H996 9517 bên: 'between' (main) [approved], left unchanged (agrees with the echo)
+PROPOSED                   H7657 8269 šibʿîm: 'seventy'
+TOO FEW KEEPERS (1)        H3303: beautiful: LIT
+TOO FEW KEEPERS (1)        H7130: in its midst: YLT
+ALREADY HAS AN ENTRY       H241 2305 ʾōzen: 'ear' (main) [approved], left unchanged (agrees with the echo)
+PROPOSED                   H7647 8258 śābāʿ: 'plenty' (also: abundance)
+PROPOSED                   H4672 4838 māṣāʾ: 'find'
+LEMMA CHOSEN BY USE        H7704: 8322 śādeh (48 uses), 8321 śāday (0 uses); took 8322
+ALREADY HAS AN ENTRY       H7704 8322 śādeh: 'field' (main) [approved], left unchanged (agrees with the echo)
+TOO FEW KEEPERS (1)        H6963: voice: SLT
+PROPOSED                   H7458 8048 rāʿāb: 'famine'
+TOO FEW KEEPERS (1)        H5775: birds: ASV
+TOO FEW KEEPERS (1)        H7218: head: SLT
+PROPOSED                   H4397 4529 malʾāk: 'messenger'
+PROPOSED                   H6153 6532 ʿereb: 'evening'
+PROPOSED                   H2351 2245 ḥûṣ: 'outside' (also: without)
+CHECK THE RENDERING        H5265 5511 nāsaʿ: 'pull out' (also: remove, journey) - the keeping translations use different words
+PROPOSED                   H5795 6118 ʿēz: 'goat'
+TOO FEW KEEPERS (1)        H2142: remember: SLT
+LEMMA CHOSEN BY USE        H953: 9470 bôr (9 uses), 9471 bôr hassirâ (0 uses); took 9470
+PROPOSED                   H953 9470 bôr: 'pit'
+TOO FEW KEEPERS (1)        H6622: interpret: SLT
+PROPOSED                   H8346 9024 šiššîm: 'sixty'
+PROPOSED                   H6010 6373 ʿēmeq: 'valley' (also: vale)
+PROPOSED                   H226 2147 ʾôt: 'sign'
+PROPOSED                   H1851 1707 daq: 'thin'
+PROPOSED                   H4033 4128 māgôr: 'sojourning' (also: sojournest)
+TOO FEW KEEPERS (1)        H3972: anything: LIT
+PROPOSED                   H8084 8733 šĕmōnîm: 'eighty'
+PROPOSED                   H5172 5409 nāḥaš: 'divine'
+PROPOSED                   H7093 7628 qēṣ: 'end'
+PROPOSED                   H7126 7664 qārab: 'near'
+PROPOSED                   H7408 7982 rākaš: 'acquire'
+PROPOSED                   H4399 4530 mĕlāʾkâ: 'work'
+TOO FEW KEEPERS (1)        H1245: will seek: SLT
+TOO FEW KEEPERS (1)        H7604: left: YLT
+ALREADY HAS AN ENTRY       H4392 4524 mālēʾ: 'full' (main) [approved], left unchanged (agrees with the echo)
+PROPOSED                   H2486 2392 ḥālîlâ: 'far'
+PROPOSED                   H5595 5891 sāpâ: 'consume' (also: destroy)
+PROPOSED                   H2555 2474 ḥāmās: 'violence' (also: iniquity)
+PROPOSED                   H7378 7944 rîb: 'quarrel' (also: strove, strive)
+PROPOSED                   H8462 9151 tĕḥillâ: 'beginning' (also: commencement)
+CHECK THE RENDERING        H1368 1195 gibbôr: 'strong' (also: giant, heroes who from) - the keeping translations use different words
+PROPOSED                   H6951 7466 qāhāl: 'assembly'
+CHECK THE RENDERING        H7716 8334 śeh: 'one of a flock' (also: sheep, lamb) - the keeping translations use different words
+TOO FEW KEEPERS (1)        H3415: evil: LIT
+TOO FEW KEEPERS (1)        H485: bundles: YLT
+TOO FEW KEEPERS (1)        H4959: will feel: SLT
+TOO FEW KEEPERS (1)        H5236: foreign: CPD
+PROPOSED                   H7534 8136 raq: 'thin' (also: lean that, lean)
+ALREADY HAS AN ENTRY       H4941 5153 mišpāṭ: 'judgment' (main) [proposed], left unchanged (agrees with the echo)
+TOO FEW KEEPERS (1)        H1644: sent: BBE
+TOO FEW KEEPERS (1)        H7392: ride: SLT
+TOO FEW KEEPERS (1)        H7919: although: BSB
+TOO FEW KEEPERS (1)        H8552: Likewise: CPD
+PROPOSED                   H2233 2115 zeraʿ: 'seed'
+ALREADY HAS AN ENTRY       H4428 4564 melek: 'king' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H2472 2377 ḥălôm: 'dream'
+LEMMA CHOSEN BY USE        H5971: 6330 ʿam (27 uses), 6331 ʿam (6 uses); took 6330
+ALREADY HAS AN ENTRY       H5971 6330 ʿam: 'people' (main) [approved], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H1471: 1308 gôy (25 uses), 1309 gôyim (2 uses); took 1308
+PROPOSED                   H1471 1308 gôy: 'nation'
+ALREADY HAS AN ENTRY       H1285 1102 bĕrît: 'covenant' (main) [proposed], left unchanged (agrees with the echo)
+TOO FEW KEEPERS (1)        H6030: answered: YLT
+ALREADY HAS AN ENTRY       H1058 824 bākâ: 'weep' (main) [approved], left unchanged (agrees with the echo)
+PROPOSED                   H400 4089 ʾōkel: 'food'
+LEMMA CHOSEN BY USE        H4135: 4235 mûl (16 uses), 4236 mālal (0 uses); took 4235
+PROPOSED                   H4135 4235 mûl: 'circumcise'
+ALREADY HAS AN ENTRY       H6242 6634 ʿeśrîm: 'twenty' (main) [approved], left unchanged (agrees with the echo)
+TOO FEW KEEPERS (1)        H5800: left: YLT
+TOO FEW KEEPERS (1)        H7125: meet: NET
+PROPOSED                   H6662 7117 ṣaddîq: 'righteous' (also: just)
+PROPOSED                   H7431 8013 remeś: 'thing'
+LEMMA CHOSEN BY USE        H518: 5417 ʾim (67 uses), 5418 כִּי אם־ (9 uses); took 5417
+ALREADY HAS AN ENTRY       H518 5417 ʾim: 'if' (main) [approved], left unchanged (the echo suggests 'except')
+LEMMA CHOSEN BY USE        H7641: 8252 šibbōlet (10 uses), 8251 šibbōlet (0 uses); took 8252
+PROPOSED                   H7641 8252 šibbōlet: 'ear'
+TOO FEW KEEPERS (1)        H6256: time: YLT
+TOO FEW KEEPERS (1)        H7323: ran: LIT
+PROPOSED                   H1272 1088 bāraḥ: 'flee'
+ALREADY HAS AN ENTRY       H2091 1960 zāhāb: 'gold' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H6083 6452 ʿāpār: 'dust'
+PROPOSED                   H3409 3425 yārēk: 'thigh'
+TOO FEW KEEPERS (1)        H6605: opened: BSB
+PROPOSED                   H2945 2934 ṭap: 'on' (also: infant)
+PROPOSED                   H6810 7298 ṣāʿîr: 'younger' (also: small)
+TOO FEW KEEPERS (1)        H7931: dwell: BST
+PROPOSED                   H7198 7748 qešet: 'bow'
+LEMMA CHOSEN BY USE        H5930: 6287 ʿōlâ (7 uses), 6288 ʿōlâ (0 uses); took 6287
+ALREADY HAS AN ENTRY       H5930 6287 ʿōlâ: 'olah' (main) [proposed], left unchanged (the echo suggests 'offering')
+PROPOSED                   H4194 4302 māwet: 'death'
+PROPOSED                   H4731 4911 maqqēl: 'rod'
+PROPOSED                   H4929 5137 mišmār: 'prison' (also: ward)
+PROPOSED                   H6190 6575 ʿorlâ: 'foreskin' (also: uncircumcision)
+TOO FEW KEEPERS (1)        H3847: put: BST
+TOO FEW KEEPERS (1)        H571: truth: SLT
+TOO FEW KEEPERS (1)        H7926: shoulder: SLT
+PROPOSED                   H3364 3376 yāqaṣ: 'awake' (also: awaketh)
+PROPOSED                   H7291 7852 rādap: 'pursue'
+PROPOSED                   H8317 8990 šāraṣ: 'swarm' (also: teem with)
+PROPOSED                   H8199 8861 šāpaṭ: 'judge'
+LEMMA CHOSEN BY USE        H5945: 6303 ʿelyôn (4 uses), 6302 ʿelyôn (1 uses); took 6303
+PROPOSED                   H5945 6303 ʿelyôn: 'high'
+PROPOSED                   H8242 8906 śaq: 'sack' (also: bag)
+TOO FEW KEEPERS (1)        H7230: multitude: SLT
+PROPOSED                   H6119 6496 ʿāqēb: 'heel'
+PROPOSED                   H5141 5372 nezem: 'ring' (also: earring)
+PROPOSED                   H402 4110 ʾoklâ: 'food'
+LEMMA CHOSEN BY USE        H6635: 7088 ṣābāʾ (4 uses), 7089 ṣābāʾ (0 uses); took 7088
+PROPOSED                   H6635 7088 ṣābāʾ: 'host' (also: army)
+PROPOSED                   H3978 4066 maʾăkāl: 'food'
+ALREADY HAS AN ENTRY       H784 8472 ʾēš: 'fire' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H2820 2799 ḥāśak: 'withhold' (also: have kept)
+PROPOSED                   H3775 3844 keśeb: 'lamb' (also: young sheep)
+PROPOSED                   H7381 7950 rêaḥ: 'smell' (also: fragrance)
+PROPOSED                   H3816 3886 lĕʾōm: 'people' (also: race)
+PROPOSED                   H1556 1396 gālal: 'roll'
+PROPOSED                   H6435 6856 פֶּן־: 'lest'
+TOO FEW KEEPERS (1)        H2898: best: LEB
+TOO FEW KEEPERS (1)        H3240: will leave: SLT
+TOO FEW KEEPERS (1)        H5771: iniquity: JUB
+PROPOSED                   H6666 7120 ṣĕdāqâ: 'righteousness' (also: unto justice)
+PROPOSED                   H8210 8873 šāpak: 'shed' (also: he pouring out)
+LEMMA CHOSEN BY USE        H6869: 7368 ṣārâ (3 uses), 7367 baṣṣārâ (0 uses), 7369 ṣārâ (0 uses); took 7368
+PROPOSED                   H6869 7368 ṣārâ: 'distress'
+PROPOSED                   H2308 2199 ḥādal: 'cease' (also: stop building)
+PROPOSED                   H3519 3549 kābôd: 'glory' (also: honor)
+LEMMA CHOSEN BY USE        H8163: 8814 śāʿir (2 uses), 8815 śāʿîr (1 uses), 8816 śāʿîr (0 uses); took 8814
+PROPOSED                   H8163 8814 śāʿir: 'hairy'
+PROPOSED                   H3824 3897 lēbāb: 'heart'
+LEMMA CHOSEN BY USE        H5158: 5390 naḥal (3 uses), 5391 naḥal (0 uses); took 5390
+PROPOSED                   H5158 5390 naḥal: 'valley'
+PROPOSED                   H7837 8469 šaḥar: 'dawn' (also: at daybreak)
+PROPOSED                   H4605 4760 maʿal: 'upward'
+CHECK THE RENDERING        H7075 7607 qinyān: 'thing got' (also: good, possessions that, property) - the keeping translations use different words
+PROPOSED                   H1494 1334 gāzaz: 'shear'
+PROPOSED                   H539 5653 ʾāman: 'believe'
+PROPOSED                   H6419 6839 pālal: 'pray'
+CHECK THE RENDERING        H6484 6910 pāṣar: 'push' (also: press) - the keeping translations use different words
+LEMMA CHOSEN BY USE        H6679: 7137 ṣûd (3 uses), 7138 ṣûd (0 uses); took 7137
+PROPOSED                   H6679 7137 ṣûd: 'hunt'
+LEMMA CHOSEN BY USE        H7673: 8286 šābat (3 uses), 8287 šābat (0 uses); took 8286
+PROPOSED                   H7673 8286 šābat: 'cease' (also: ceaseth by)
+TOO FEW KEEPERS (1)        H3559: ready: SLT
+TOO FEW KEEPERS (1)        H3581: strength: JUB
+TOO FEW KEEPERS (1)        H4186: dwelling: DRC
+TOO FEW KEEPERS (1)        H6720: provision: YLT
+TOO FEW KEEPERS (1)        H6900: grave: SLT
+TOO FEW KEEPERS (1)        H6908: gather: SLT
+TOO FEW KEEPERS (1)        H7185: hard: JUB
+PROPOSED                   H5087 5308 nādar: 'vow' (also: make, then he made, he made)
+LEMMA CHOSEN BY USE        H2717: 2677 ḥārēb (2 uses), 2678 ḥārēb (0 uses), 2679 ḥārab (0 uses); took 2677
+PROPOSED                   H2717 2677 ḥārēb: 'dry up' (also: dry on)
+PROPOSED                   H3700 3759 kāsap: 'long' (also: desire, greatly desire)
+PROPOSED                   H5219 5462 nĕkōʾt: 'spice' (also: spicery, bore tragacanth, aroma, tragacanth gum)
+PROPOSED                   H3653 3708 kēn: 'office' (also: place, station)
+PROPOSED                   H4820 5009 mirmâ: 'deceit' (also: guile, deceitfully)
+PROPOSED                   H2729 2693 ḥārad: 'tremble' (also: astonish, terrify with)
+PROPOSED                   H4864 5058 maśʾēt: 'portion' (also: take gift)
+PROPOSED                   H6651 7106 ṣābar: 'lay up'
+LEMMA CHOSEN BY USE        H7819: 8448 šāḥaṭ (2 uses), 8449 šaḥăṭâ (0 uses); took 8448
+PROPOSED                   H7819 8448 šāḥaṭ: 'slaughter' (also: kill, put, slay)
+LEMMA CHOSEN BY USE        H5749: 6069 ʿûd (2 uses), 6068 ʿûd (0 uses); took 6069
+CHECK THE RENDERING        H5749 6069 ʿûd: 'bear witness' (also: say, himself declared, positively testify, declare, earnestly forewarn, fiercely protested saying, protest, protest protested) - the keeping translations use different words
+PROPOSED                   H491 5111 ʾalmānût: 'widowhood' (also: widow's)
+PROPOSED                   H1637 1482 gōren: 'threshing-floor'
+PROPOSED                   H2564 2490 ḥēmār: 'slime'
+PROPOSED                   H3671 3728 kānāp: 'wing'
+LEMMA CHOSEN BY USE        H5848: 6175 ʿāṭap (2 uses), 6173 ʿāṭap (0 uses), 6174 ʿāṭap (0 uses); took 6175
+PROPOSED                   H5848 6175 ʿāṭap: 'feeble' (also: weaker, late in bearing)
+CHECK THE RENDERING        H6237 6628 ʿāśar: 'tale the tenth of' (also: offer tithes, tithe, tithe it) - the keeping translations use different words
+PROPOSED                   H7937 8577 šākar: 'drunk' (also: drunken)
+LEMMA CHOSEN BY USE        H5355: 5613 nāqî (2 uses), 5614 nāqîʾ (0 uses); took 5613
+CHECK THE RENDERING        H5355 5613 nāqî: 'clean' (also: clear, free, pure, hast been acquitted) - the keeping translations use different words
+PROPOSED                   H5358 5618 nāqam: 'avenge' (also: take)
+PROPOSED                   H7794 8421 šôr: 'ox'
+PROPOSED                   H8313 8985 śārap: 'burn'
+CHECK THE RENDERING        H314 3134 ʾaḥărôn: 'coming after' (also: behind them, next, behind) - the keeping translations use different words
+PROPOSED                   H7880 8512 śîaḥ: 'no shrub'
+PROPOSED                   H3455 3477 yāśam: 'place' (also: put)
+PICK THE LEMMA BY HAND      H3722: 3783 kipper (1 uses), 3784 kāpar (1 uses)
+PROPOSED                   H5641 5945 sātar: 'hide'
+CHECK THE RENDERING        H7368 7933 rāḥaq: 'be far' (also: way off) - the keeping translations use different words
+LEMMA CHOSEN BY USE        H7936: 8576 śākar (2 uses), 8575 sākar (0 uses); took 8576
+PROPOSED                   H7936 8576 śākar: 'hire'
+TOO FEW KEEPERS (1)        H2530: pleasant: ROT
+TOO FEW KEEPERS (1)        H3384: cast: SLT
+TOO FEW KEEPERS (1)        H5929: leaves: CPD
+TOO FEW KEEPERS (1)        H6413: escape: YLT
+TOO FEW KEEPERS (1)        H8318: reptiles having: BST
