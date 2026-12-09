@@ -1,0 +1,45 @@
+Echoes file: /home/andrew/projects/translation_prep/output/Judges_echoes.json (Judges)
+9 proposal(s) written to projects/english_literal/proposals/echoes_judges.csv
+
+ALREADY HAS AN ENTRY       H5288 5539 naʿar: 'boy' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H3423 3440 yāraš: 'take possession of' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H3381 3394 yārad: 'come down' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H4397 4529 malʾāk: 'messenger'
+CHOOSE THE WORD            H2388 2282 ḥāzaq: 'be firm' - no translation keeps one word; KJV: strengthened 3:12, 7:11; retained 7:8, 19:4; held 7:20, 16:26; strong 1:28; aided 9:24; strengthen 16:28; took 19:25; hold 19:29; encouraged 20:22
+PROPOSED                   H3467 3490 yāšaʿ: 'save'
+CHOOSE THE WORD            H2199 2078 zāʿaq: 'cry' - no translation keeps one word; KJV: cried 3:9, 3:15, 6:6, 6:7, 10:10; called 4:10, 12:2; gathered together 4:13, 18:22; gathered 6:34, 6:35; cry 10:14; company 18:23
+PROPOSED                   H7592 8196 šāʾal: 'ask'
+ALREADY HAS AN ENTRY       H2583 2515 ḥānâ: 'decline' (main) [proposed], left unchanged (the echo suggests 'encamp')
+ALREADY HAS AN ENTRY       H5493 5760 sûr: 'turn aside' (main) [proposed], left unchanged (the echo suggests 'turn')
+CHOOSE THE WORD            H622 6610 ʾāsap: 'gather' - no translation keeps one word; KJV: gathered 2:10, 3:13, 6:33, 11:20, 20:11; themselves together 10:17, 20:14; gathered together 9:6; together 11:20; gathered them together 16:23; lose 18:25; took 19:15; receiveth 19:18
+ALREADY HAS AN ENTRY       H7125 7663 qirʾâ: 'meet' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H3898: 3979 lāḥam (31 uses), 3980 lāḥam (0 uses); took 3979
+ALREADY HAS AN ENTRY       H3898 3979 lāḥam: 'fought' (main) [proposed], left unchanged (the echo suggests 'fight')
+ALREADY HAS AN ENTRY       H7291 7852 rādap: 'pursue' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H3920 4005 lākad: 'take'
+CHOOSE THE WORD            H341 3426 ʾāyab: 'be hostile to' - no translation keeps one word; KJV: enemies 2:14, 2:14, 2:18, 3:28, 5:31, 8:34, 11:36; enemy 16:23, 16:24
+ALREADY HAS AN ENTRY       H8121 8775 šemeš: 'sun' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H5127 5354 nûs: 'flee' - no translation keeps one word; KJV: fled 1:6, 7:21, 7:21, 7:22, 8:12, 9:21, 9:40, 9:51, 20:45, 20:47; fled away 4:15, 4:17; hide 6:11; flee 20:32
+ALREADY HAS AN ENTRY       H3254 3256 yāsap: 'add' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H7965 8604 šālôm: 'shalom' (main) [proposed], left unchanged (the echo suggests 'peace')
+ROOT MEMBER HAS AN ENTRY   H3427 3444: 'dwell' [approved], 'sit' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H1980 1838: 'go' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3212 3210: 'go' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H802 8664: 'woman' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3898 3979: 'fought' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H3901 3984 lāḥem: no row
+ROOT MEMBER HAS AN ENTRY   H4421 4556: 'war' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5288 5539: 'boy' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5291 5543: 'maiden' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H2583 2515: 'decline' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4264 4382: 'camp' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3423 3440: 'take possession of' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3425 3442: 'a possession' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H8492 9183: 'must' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H3467 3490: יָשַׁע
+ROOT MEMBER USED ONCE      H8668 9371 tĕšûʿâ: no row
+ROOT RULE ADDED            H4397 4529: לאך
+ROOT MEMBER USED ONCE      H4399 4530 mĕlāʾkâ: no row
+ROOT RULE ADDED            H7592 8196: שָׁאַל
+ROOT MEMBER USED ONCE      H7596 8198 šĕʾēlâ: no row
+ROOT RULE ADDED            H3920 4005: לָכַד
