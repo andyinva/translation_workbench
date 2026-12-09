@@ -1,0 +1,30 @@
+Echoes file: /home/andrew/projects/translation_prep/output/Malachi_echoes.json (Malachi)
+6 proposal(s) written to projects/english_literal/proposals/echoes_malachi.csv
+
+PROPOSED                   H959 9476 bāzâ: 'despise' (also: contemptible)
+ALREADY HAS AN ENTRY       H3372 3384 yārēʾ: 'fear' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H833 9005 ʾāšar: 'go straight' (main) [proposed], left unchanged (the echo suggests 'bless')
+ALREADY HAS AN ENTRY       H7843 8476 šāḥat: 'go to ruin' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H1129 907 bānâ: 'build' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H7564 8165 rišʿâ: 'wickedness' (also: evil, lawlessness, injustice)
+ALREADY HAS AN ENTRY       H113 908 ʾādôn: 'lord' (main) [approved], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H5493 5760 sûr: 'turn aside' (main) [proposed], left unchanged (the echo suggests 'depart')
+PROPOSED                   H1605 1448 gāʿar: 'rebuke' (also: reprehend)
+ALREADY HAS AN ENTRY       H2706 2664 ḥōq: 'something prescribed' (main) [proposed], left unchanged (the echo suggests 'statute')
+ALREADY HAS AN ENTRY       H3519 3549 kābôd: 'abundance' (main) [proposed], left unchanged (the echo suggests 'honor')
+ALREADY HAS AN ENTRY       H2656 2592 ḥēpeṣ: 'delight' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H6437 6858 pānâ: 'turn' - no translation keeps one word; KJV: regardeth 2:13; prepare 3:1
+ALREADY HAS AN ENTRY       H7126 7664 qārab: 'come near' (main) [proposed], left unchanged (agrees with the echo)
+ROOT MEMBER HAS AN ENTRY   H7563 8164: 'wicked' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H7564 8165: רשׁע
+ROOT RULE ADDED TO ENTRY   H3027 3020: 'hand' [proposed] kept, rule added
+ROOT MEMBER USED ONCE      H3709 3766 kap: no row
+ROOT MEMBER HAS AN ENTRY   H3372 3384: 'fear' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3373 3385: 'fearing' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4172 4276: 'fear' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H959 9476: בָזָה
+ROOT MEMBER USED ONCE      H2654 2589 ḥāpēṣ: no row
+ROOT MEMBER USED ONCE      H2655 2591 ḥāpēṣ: no row
+ROOT RULE ADDED TO ENTRY   H2656 2592: 'delight' [proposed] kept, rule added
+ROOT MEMBER HAS AN ENTRY   H3513 3543: 'be heavy' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3519 3549: 'abundance' [proposed]; left unchanged (approved, or it has a rule already)
