@@ -1,0 +1,7 @@
+Echoes file: /home/andrew/projects/translation_prep/output/Obadiah_echoes.json (Obadiah)
+1 proposal(s) written to projects/english_literal/proposals/echoes_obadiah.csv
+
+ALREADY HAS AN ENTRY       H2428 2328 ḥayil: 'strength' (main) [proposed], left unchanged (the echo suggests 'substance')
+ALREADY HAS AN ENTRY       H6 6358 ʾābad: 'perish' (main) [proposed], left unchanged (agrees with the echo)
+ROOT MEMBER USED ONCE      H1219 1027 bāṣar: no row
+CHOOSE THE WORD (ROOT)     H6869 7368 ṣārâ: 'strait'
