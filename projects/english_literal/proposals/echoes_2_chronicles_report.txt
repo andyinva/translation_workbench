@@ -1,0 +1,63 @@
+Echoes file: /home/andrew/projects/translation_prep/output/2_Chronicles_echoes.json (2 Chronicles)
+14 proposal(s) written to projects/english_literal/proposals/echoes_2_chronicles.csv
+
+ALREADY HAS AN ENTRY       H2388 2282 ḥāzaq: 'be firm' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H4421 4556 milḥāmâ: 'war' (main) [proposed], left unchanged (the echo suggests 'battle')
+LEMMA CHOSEN BY USE        H4427: 4562 mālak (79 uses), 4563 mālak (0 uses); took 4562
+ALREADY HAS AN ENTRY       H4427 4562 mālak: 'be king' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H3627 3677 kĕlî: 'vessel' (main) [proposed], left unchanged (the echo suggests 'article')
+CHOOSE THE WORD            H7230 7786 rōb: 'multitude' - no translation keeps one word; KJV: abundance 1:15, 2:9, 4:18, 9:1, 9:9, 9:27, 11:23, 14:15, 15:9, 17:5, 18:1, 18:2, 20:25, 24:11, 29:35, 32:5, 32:29; great 24:24, 30:13; multitude 5:6; huge 16:8; greatness 24:27; much 27:3; long 30:5; number 30:24; abundantly 31:5; plenty 31:10
+CHOOSE THE WORD            H1875 1729 dāraš: 'resort to' - no translation keeps one word; KJV: sought 1:5, 14:7, 14:7, 16:12, 17:3, 17:4, 22:9, 25:15, 25:20, 26:5, 26:5; seek 12:14, 14:4, 15:2, 15:12, 15:13, 19:3, 20:3, 30:19, 31:21, 34:3; enquire 18:4, 18:6, 18:7, 32:31, 34:21, 34:26; required 24:6; require 24:22; questioned 31:9
+ALREADY HAS AN ENTRY       H4438 4571 malkût: 'kingdom' (main) [proposed], left unchanged (the echo suggests 'royalty')
+CHOOSE THE WORD            H5437 5705 sābab: 'turn about' - no translation keeps one word; KJV: about 13:13, 14:7, 17:9, 18:31, 23:2; compass 4:2, 4:3; turned 6:3, 36:4; in 21:9; turned away 29:6; compassed 33:14; turn 35:22
+LEMMA CHOSEN BY USE        H3559: 3593 kûn (27 uses), 3594 nākôn (0 uses); took 3593
+CHOOSE THE WORD            H3559 3593 kûn: 'be firm' - no translation keeps one word; KJV: prepared 1:4, 3:1, 8:16, 12:14, 19:3, 20:33, 26:14, 27:6, 29:19, 29:36, 31:11, 35:10, 35:14, 35:15, 35:16, 35:20; prepare 2:9, 31:11, 35:4, 35:4, 35:6; provide 2:7; established 12:1; stablished 17:5; order 29:35; prepareth 30:19; ready 35:14
+ALREADY HAS AN ENTRY       H582 6145 ʾĕnôš: 'man' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H3824 3897 lēbāb: 'heart' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H3898: 3979 lāḥam (15 uses), 3980 lāḥam (0 uses); took 3979
+ALREADY HAS AN ENTRY       H3898 3979 lāḥam: 'fought' (main) [proposed], left unchanged (the echo suggests 'fight')
+ALREADY HAS AN ENTRY       H1129 907 bānâ: 'build' (main) [proposed], left unchanged (the echo suggests 'built')
+ALREADY HAS AN ENTRY       H6242 6634 ʿeśrîm: 'twenty' (main) [approved], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H5930: 6287 ʿōlâ (30 uses), 6288 ʿōlâ (0 uses); took 6287
+ALREADY HAS AN ENTRY       H5930 6287 ʿōlâ: 'olah' (main) [proposed], left unchanged (the echo suggests 'offering')
+PROPOSED                   H6951 7466 qāhāl: 'congregation' (also: convocation)
+PROPOSED                   H4467 4607 mamlākâ: 'kingdom'
+ALREADY HAS AN ENTRY       H8179 8837 šaʿar: 'gate' (main) [approved], left unchanged (agrees with the echo)
+PROPOSED                   H6256 6649 ʿēt: 'time'
+ALREADY HAS AN ENTRY       H7223 7778 riʾšôn: 'first' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD (ROOT)     H4608 4762 maʿăleh: 'ascent'
+ROOT MEMBER HAS AN ENTRY   H4609 4764: 'step' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5927 6284: 'go up' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5930 6287: 'olah' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5944 6301: 'roof-chamber' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5945 6302: 'high' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4720 4897: 'sacred place' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H6918 7431: 'sacred' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H6942 7455: 'be set apart' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H6944 7457: 'holiness' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H5782 6104 ʿûr: 'rouse oneself'
+ROOT MEMBER HAS AN ENTRY   H5892 6245: 'city' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7227 7782: 'much' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H7230 7786: רָבַב
+ROOT MEMBER HAS AN ENTRY   H7725 8344: 'return' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H8666 9369: 'return' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H2388 2282: 'be firm' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H2389 2283 ḥāzāq: no row
+CHOOSE THE WORD (ROOT)     H2393 2288 ḥezqâ: 'strength'
+ROOT MEMBER HAS AN ENTRY   H3615 3663: 'be complete' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H3617 3665 kālâ: no row
+ROOT MEMBER HAS AN ENTRY   H3627 3677: 'vessel' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H4357 4483 miklâ: no row
+ROOT MEMBER HAS AN ENTRY   H3898 3979: 'fought' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4421 4556: 'war' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H3559 3593: כּוּן
+ROOT MEMBER USED ONCE      H3563 3599 kôs: no row
+CHOOSE THE WORD (ROOT)     H4349 4474 mākôn: 'fixed place'
+CHOOSE THE WORD (ROOT)     H4350 4476 mĕkônâ: 'fixed resting-place'
+ROOT RULE ADDED            H1875 1729: דָּרַשׁ
+CHOOSE THE WORD (ROOT)     H4097 4191 midrāš: 'study'
+CHOOSE THE WORD (ROOT)     H6950 7465 qāhal: 'assemble as an assembly'
+ROOT RULE ADDED            H6951 7466: קהל
+ROOT MEMBER HAS AN ENTRY   H3820 3892: 'inner man' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3824 3897: 'heart' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H1129 907: 'build' [proposed]; left unchanged (approved, or it has a rule already)
