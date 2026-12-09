@@ -1,0 +1,53 @@
+Echoes file: ../translation_prep/output/Leviticus_echoes.json (Leviticus)
+20 proposal(s) written to projects/english_literal/proposals/echoes_leviticus.csv
+
+ALREADY HAS AN ENTRY       H7126 7664 qārab: 'come near' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H899: 9412 beged (55 uses), 9411 beged (0 uses); took 9412
+PROPOSED                   H899 9412 beged: 'garment'
+LEMMA CHOSEN BY USE        H2403: 2300 ḥaṭṭāʾt (82 uses), 2299 ḥaṭṭāʾâ (0 uses); took 2300
+CHOOSE THE WORD            H2403 2300 ḥaṭṭāʾt: 'sin' - no translation keeps one word; KJV: offering 4:3, 4:8, 4:20, 4:21, 4:24, 4:25, 4:29, 4:29, 4:33, 4:33, 4:34, 5:6, 5:7, 5:8, 5:9, 5:9, 5:11, 5:11, 5:12, 6:17, 6:25, 6:25, 6:30, 7:7, 7:37, 8:2, 8:14, 8:14, 9:2, 9:3, 9:7, 9:8, 9:10, 9:15, 9:22, 10:16, 10:17, 10:19, 10:19, 12:6, 12:8, 14:13, 14:13, 14:19, 14:22, 14:31, 15:15, 15:30, 16:3, 16:5, 16:6, 16:9, 16:11, 16:11, 16:15, 16:25, 16:27, 16:27, 23:19; sin 4:3, 4:14, 4:14, 4:23, 4:26, 4:28, 4:28, 4:32, 4:35, 5:6, 5:6, 5:10, 5:13, 19:22, 19:22; sins 16:16, 16:21, 16:30, 16:34, 26:18, 26:21, 26:24, 26:28
+LEMMA CHOSEN BY USE        H2930: 2920 ṭāmēʾ (85 uses), 2921 ṭāmĕʾâ (0 uses); took 2920
+CHOOSE THE WORD            H2930 2920 ṭāmēʾ: 'be unclean' - no translation keeps one word; KJV: unclean 11:24, 11:24, 11:25, 11:26, 11:27, 11:28, 11:31, 11:32, 11:32, 11:33, 11:34, 11:34, 11:35, 11:36, 11:39, 11:40, 11:40, 12:2, 12:2, 12:5, 13:3, 13:8, 13:11, 13:14, 13:15, 13:20, 13:22, 13:25, 13:27, 13:30, 13:59, 14:36, 14:46, 15:4, 15:4, 15:5, 15:6, 15:7, 15:8, 15:9, 15:10, 15:10, 15:11, 15:16, 15:17, 15:18, 15:19, 15:20, 15:20, 15:21, 15:22, 15:23, 15:24, 15:24, 15:27, 15:27, 17:15, 20:25, 22:5, 22:6; defile 11:44, 15:31, 18:20, 18:23, 18:24, 18:28, 18:30, 20:3, 21:4, 21:11, 22:8; defiled 5:3, 11:43, 13:46, 15:32, 18:24, 18:25, 18:27, 19:31, 21:1, 21:3; uncleanness 22:5
+CHOOSE THE WORD            H801 8652 ʾiššeh: 'an offering made by fire' - no translation keeps one word; KJV: fire 1:9, 1:13, 1:17, 2:2, 2:3, 2:9, 2:10, 2:11, 2:16, 3:3, 3:5, 3:9, 3:11, 3:14, 3:16, 4:35, 5:12, 6:17, 6:18, 7:5, 7:25, 7:30, 7:35, 8:21, 8:28, 10:12, 10:13, 10:15, 21:6, 21:21, 22:22, 22:27, 23:8, 23:13, 23:18, 23:25, 23:27, 23:36, 23:36, 23:37, 24:7, 24:9; offerings 2:3, 2:10, 6:18, 7:30, 7:35, 10:12, 21:6, 21:21, 24:9; offering 2:11; sacrifices 10:13
+LEMMA CHOSEN BY USE        H7133: 7670 qorbān (40 uses), 7671 qurbān (0 uses); took 7670
+ALREADY HAS AN ENTRY       H7133 7670 qorbān: 'qorban' (main) [proposed], left unchanged (the echo suggests 'offering')
+LEMMA CHOSEN BY USE        H7819: 8448 šāḥaṭ (36 uses), 8449 šaḥăṭâ (0 uses); took 8448
+CHOOSE THE WORD            H7819 8448 šāḥaṭ: 'slaughter' - no translation keeps one word; KJV: kill 1:5, 1:11, 3:2, 3:8, 3:13, 4:4, 4:24, 4:24, 4:33, 7:2, 7:2, 14:13, 14:19, 14:25, 14:50, 16:11, 16:15, 22:28; killed 4:15, 6:25, 6:25, 8:19, 14:5, 14:6; slew 8:15, 8:23, 9:8, 9:12, 9:15, 9:18; slay 4:29, 4:33, 14:13; killeth 17:3, 17:3; slain 14:51
+LEMMA CHOSEN BY USE        H5930: 6287 ʿōlâ (62 uses), 6288 ʿōlâ (0 uses); took 6287
+ALREADY HAS AN ENTRY       H5930 6287 ʿōlâ: 'olah' (main) [proposed], left unchanged (the echo suggests 'whole burnt-offering')
+ALREADY HAS AN ENTRY       H6086 6455 ʿēṣ: 'tree' (main) [approved], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H4150 4253 môʿēd: 'appointment' (main) [proposed], left unchanged (the echo suggests 'appointed time')
+CHOOSE THE WORD            H929 9443 bĕhēmâ: 'beast' - no translation keeps one word; KJV: beast 7:21, 7:25, 7:26, 11:26, 11:39, 18:23, 18:23, 20:15, 20:15, 20:16, 20:16, 20:25, 24:18, 24:21, 27:9, 27:10, 27:10, 27:11, 27:11, 27:27, 27:28; cattle 1:2, 5:2, 19:19, 25:7, 26:22; beasts 11:2, 11:3, 11:46, 20:25, 27:26
+ALREADY HAS AN ENTRY       H7651 8263 šebaʿ: 'seven' (main) [approved], left unchanged (agrees with the echo)
+PROPOSED                   H2708 2666 ḥuqqâ: 'statute'
+PROPOSED                   H2145 2019 zākār: 'male'
+LEMMA CHOSEN BY USE        H3722: 3783 kipper (49 uses), 3784 kāpar (0 uses); took 3783
+PROPOSED                   H3722 3783 kipper: 'atonement'
+ALREADY HAS AN ENTRY       H1320 1141 bāśār: 'flesh' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H784 8472 ʾēš: 'fire' (main) [proposed], left unchanged (agrees with the echo)
+CHECK THE RENDERING        H2351 2245 ḥûṣ: 'the outside' (also: without) - the keeping translations use different words
+ALREADY HAS AN ENTRY       H168 1528 ʾōhel: 'tent' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H8313 8985 śārap: 'burnt'
+CHOOSE THE WORD (ROOT)     H4720 4897 miqdāš: 'sacred place'
+ROOT MEMBER HAS AN ENTRY   H6918 7431: 'sacred' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H6942 7455: 'be set apart' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H6944 7457: 'holiness' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H2398 2293 ḥāṭāʾ: 'miss'
+CHOOSE THE WORD (ROOT)     H2399 2294 ḥēṭĕʾ: 'sin'
+ROOT RULE ADDED            H2403 2300: חָטָא
+ROOT RULE ADDED TO ENTRY   H7126 7664: 'come near' [proposed] kept, rule added
+ROOT MEMBER HAS AN ENTRY   H7133 7670: 'qorban' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED TO ENTRY   H7138 7677: 'near' [proposed] kept, rule added
+ROOT MEMBER HAS AN ENTRY   H2076 1945: 'sacrifice' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H2077 1946: 'sacrifice' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4196 4304: 'altar' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H2930 2920: טָמֵא
+CHOOSE THE WORD (ROOT)     H2931 2922 ṭāmēʾ: 'unclean'
+CHOOSE THE WORD (ROOT)     H2932 2923 ṭumʾâ: 'uncleanness'
+ROOT RULE ADDED TO ENTRY   H784 8472: 'fire' [proposed] kept, rule added
+ROOT RULE ADDED            H801 8652: אֵשׁ
+ROOT RULE ADDED            H3722 3783: כפר
+ROOT MEMBER HAS AN ENTRY   H3725 3790: 'Kippur' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3727 3793: 'kapporet' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H2706 2664 ḥōq: 'something prescribed'
+ROOT RULE ADDED            H2708 2666: חָקַק
