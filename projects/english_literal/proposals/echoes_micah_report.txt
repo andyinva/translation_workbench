@@ -1,0 +1,43 @@
+Echoes file: /home/andrew/projects/translation_prep/output/Micah_echoes.json (Micah)
+7 proposal(s) written to projects/english_literal/proposals/echoes_micah.csv
+
+ALREADY HAS AN ENTRY       H341 3426 ʾāyab: 'be hostile to' (main) [proposed], left unchanged (the echo suggests 'hater')
+LEMMA CHOSEN BY USE        H7462: 8056 rāʿâ (5 uses), 8055 bêt-ʿēqed hārōʿîm (0 uses), 8057 rāʿâ (0 uses), 8058 rāʿâ (0 uses); took 8056
+ALREADY HAS AN ENTRY       H7462 8056 rāʿâ: 'feed' (main) [proposed], left unchanged (the echo suggests 'pasture')
+ALREADY HAS AN ENTRY       H7130 7667 qereb: 'inward part' (main) [proposed], left unchanged (the echo suggests 'midst')
+ALREADY HAS AN ENTRY       H3477 3502 yāšār: 'straight' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H3293: 3297 yaʿar (3 uses), 3298 yaʿar (0 uses); took 3297
+PROPOSED                   H3293 3297 yaʿar: 'forest' (also: wood, jungle)
+ALREADY HAS AN ENTRY       H5046 5270 nāgad: 'tell' (main) [proposed], left unchanged (the echo suggests 'declare')
+ALREADY HAS AN ENTRY       H6629 7081 ṣōʾn: 'small cattle' (main) [proposed], left unchanged (the echo suggests 'sheep')
+ALREADY HAS AN ENTRY       H7379 7945 rîb: 'strife' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H6 6358 ʾābad: 'perish' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H2372 2267 ḥāzâ: 'see'
+PROPOSED                   H6584 7030 pāšaṭ: 'strip off'
+LEMMA CHOSEN BY USE        H2342: 2234 ḥûl (2 uses), 2235 ḥîl (0 uses); took 2234
+CHECK THE RENDERING        H2342 2234 ḥûl: 'whirl' (also: paine because, writhe) - the keeping translations use different words
+PROPOSED                   H1497 1337 gāzal: 'they have taken violently'
+ALREADY HAS AN ENTRY       H2388 2282 ḥāzaq: 'be firm' (main) [proposed], left unchanged (agrees with the echo)
+PICK THE LEMMA BY HAND      H2790: 2768 ḥāraš (1 uses), 2769 ḥārēš (1 uses)
+ALREADY HAS AN ENTRY       H3190 3190 yāṭab: 'be good' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H3198 3196 yākaḥ: 'decide' - no translation keeps one word; KJV: rebuke 4:3; plead 6:2
+CHOOSE THE WORD            H3807 3877 kātat: 'beat' - no translation keeps one word; KJV: pieces 1:7; beat 4:3
+PICK THE LEMMA BY HAND      H7114: 7652 qāṣēr (1 uses), 7653 qāṣar (1 uses)
+ALREADY HAS AN ENTRY       H7378 7944 rîb: 'strive' (main) [proposed], left unchanged (agrees with the echo)
+ROOT MEMBER HAS AN ENTRY   H1980 1838: 'go' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3212 3210: 'go' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4941 5153: 'judgment' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H8199 8861: 'judge' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7760 8383: 'put' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3427 3444: 'dwell' [approved], 'sit' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7218 7771: 'head' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7223 7778: 'first' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7225 7780: 'beginning' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H341 3426: 'be hostile to' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7453 8043: 'friend' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7462 8056: 'feed' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7378 7944: 'strive' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7379 7945: 'strife' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H2342 2234: חוּל
+ROOT MEMBER USED ONCE      H2427 2326 ḥîl: no row
+ROOT MEMBER HAS AN ENTRY   H7130 7667: 'inward part' [proposed]; left unchanged (approved, or it has a rule already)
