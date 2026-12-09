@@ -1,0 +1,51 @@
+Echoes file: ../translation_prep/output/Exodus_echoes.json (Exodus)
+25 proposal(s) written to projects/english_literal/proposals/echoes_exodus.csv
+
+ALREADY HAS AN ENTRY       H168 1528 ʾōhel: 'tent' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H3627 3677 kĕlî: 'vessel'
+CHOOSE THE WORD            H4390 4523 mālēʾ: 'be full' - no translation keeps one word; KJV: filled 1:7, 2:16, 28:3, 31:3, 35:31, 35:35, 40:34, 40:35; set 28:17, 31:5, 35:33, 39:10; consecrate 28:41, 29:9, 29:33, 29:35; fulfilled 7:25; full 8:21; fill 10:6; satisfied 15:9; fulfil 23:26; consecrated 29:29; yourselves 32:29
+PROPOSED                   H8145 8795 šēnî: 'second'
+CHOOSE THE WORD            H4639 4798 maʿăśeh: 'deed' - no translation keeps one word; KJV: work 18:20, 23:12, 24:10, 26:1, 26:31, 28:6, 28:8, 28:11, 28:14, 28:15, 28:15, 28:22, 28:32, 32:16, 34:10, 36:8, 36:35, 37:29, 39:3, 39:5, 39:8, 39:8, 39:15, 39:22, 39:27; needlework 27:16, 28:39, 36:37, 38:18, 39:29; works 5:4, 5:13, 23:24; labours 23:16, 23:16; network 27:4, 38:4; art 30:25, 30:35; wrought 26:36
+PROPOSED                   H5656 5961 ʿăbōdâ: 'service'
+CHOOSE THE WORD            H7126 7664 qārab: 'come near' - no translation keeps one word; KJV: bring 29:3, 29:4, 29:8, 40:12, 40:14; near 12:48, 14:20, 16:9, 40:32; nigh 3:5, 14:10, 32:19; brought 22:8, 29:10; take 28:1; come 36:2
+CHOOSE THE WORD            H7130 7667 qereb: 'inward part' - no translation keeps one word; KJV: midst 3:20, 8:22, 23:25, 33:3, 33:5, 34:12; among 17:7, 31:14, 34:9, 34:10; inwards 29:13, 29:17, 29:22; before 10:1; purtenance 12:9; him 23:21
+ALREADY HAS AN ENTRY       H3220 3219 yām: 'sea' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H3515 3545 kābēd: 'heavy' - no translation keeps one word; KJV: grievous 8:24, 9:3, 9:18, 9:24, 10:14; slow 4:10, 4:10; heavy 17:12, 18:18; hardened 7:14; much 12:38; thick 19:16
+CHOOSE THE WORD            H5647 5951 ʿābad: 'work' - no translation keeps one word; KJV: serve 1:13, 1:14, 3:12, 4:23, 7:16, 8:1, 8:20, 9:1, 9:13, 10:3, 10:7, 10:8, 10:11, 10:24, 10:26, 10:26, 12:31, 14:12, 14:12, 20:5, 21:2, 21:6, 23:24, 23:25, 23:33; work 5:18, 34:21; made 1:13; bondage 6:5; keep 13:5; serving 14:5; labour 20:9
+ALREADY HAS AN ENTRY       H6086 6455 ʿēṣ: 'tree' (main) [approved], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H4294 4414 maṭṭeh: 'branch' - no translation keeps one word; KJV: rod 4:2, 4:4, 4:17, 4:20, 7:9, 7:10, 7:12, 7:12, 7:15, 7:17, 7:19, 7:20, 8:5, 8:16, 8:17, 9:23, 10:13, 14:16, 17:5, 17:9; tribe 31:2, 31:6, 35:30, 35:34, 38:22, 38:23; rods 7:12
+CHOOSE THE WORD            H7272 7827 regel: 'foot' - no translation keeps one word; KJV: feet 3:5, 4:25, 12:11, 24:10, 25:26, 30:19, 30:21, 37:13, 40:31; foot 21:24, 21:24, 29:20; follow 11:8; times 23:14
+PROPOSED                   H4150 4253 môʿēd: 'appointment'
+LEMMA CHOSEN BY USE        H4057: 4153 midbār (27 uses), 4152 midbār (0 uses); took 4153
+PROPOSED                   H4057 4153 midbār: 'wilderness' (also: desert)
+PROPOSED                   H2076 1945 zābaḥ: 'sacrifice'
+LEMMA CHOSEN BY USE        H5930: 6287 ʿōlâ (17 uses), 6288 ʿōlâ (0 uses); took 6287
+ALREADY HAS AN ENTRY       H5930 6287 ʿōlâ: 'olah' (main) [proposed], left unchanged (the echo suggests 'offering')
+ALREADY HAS AN ENTRY       H3201 3200 yākōl: 'be able' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H582 6145 ʾĕnôš: 'man' (main) [proposed], left unchanged (agrees with the echo)
+ROOT RULE ADDED            H5647 5951: עָבַד
+ROOT MEMBER HAS AN ENTRY   H5650 5954: 'servant' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H5656 5961: עָבַד
+ROOT MEMBER USED ONCE      H4609 4764 maʿălâ: no row
+ROOT MEMBER HAS AN ENTRY   H5927 6284: 'go up' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5930 6287: 'olah' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED TO ENTRY   H3318 3330: 'go out' [proposed] kept, rule added
+CHOOSE THE WORD (ROOT)     H6918 7431 qādôš: 'sacred'
+CHOOSE THE WORD (ROOT)     H6942 7455 qādaš: 'be set apart'
+ROOT MEMBER HAS AN ENTRY   H6944 7457: 'holiness' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4191 4299: 'die' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER USED ONCE      H4194 4302 māwet: no row
+ROOT RULE ADDED TO ENTRY   H168 1528: 'tent' [proposed] kept, rule added
+ROOT RULE ADDED            H4294 4414: נָטָה
+ROOT MEMBER USED ONCE      H4296 4416 miṭṭâ: no row
+CHOOSE THE WORD (ROOT)     H5186 5425 nāṭâ: 'stretch out'
+ROOT RULE ADDED            H2076 1945: זָבַח
+CHOOSE THE WORD (ROOT)     H2077 1946 zebaḥ: 'sacrifice'
+ROOT RULE ADDED TO ENTRY   H4196 4304: 'altar' [proposed] kept, rule added
+CHOOSE THE WORD (ROOT)     H3615 3663 kālâ: 'be complete'
+ROOT MEMBER USED ONCE      H3617 3665 kālâ: no row
+ROOT RULE ADDED            H3627 3677: כָּלָה
+CHOOSE THE WORD (ROOT)     H3259 3260 yāʿad: 'appoint'
+ROOT RULE ADDED            H4150 4253: יָעַד
+CHOOSE THE WORD (ROOT)     H5712 6024 ʿēdâ: 'congregation'
+ROOT RULE ADDED TO ENTRY   H3220 3219: 'sea' [proposed] kept, rule added
