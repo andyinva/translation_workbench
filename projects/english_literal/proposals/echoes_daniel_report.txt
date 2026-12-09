@@ -1,0 +1,42 @@
+Echoes file: /home/andrew/projects/translation_prep/output/Daniel_echoes.json (Daniel)
+21 proposal(s) written to projects/english_literal/proposals/echoes_daniel.csv
+
+CHOOSE THE WORD            H560 400 ʾămar: 'say' - no translation keeps one word; KJV: said 2:5, 2:7, 2:8, 2:10, 2:15, 2:20, 2:24, 2:25, 2:26, 2:27, 2:47, 3:9, 3:14, 3:16, 3:24, 3:24, 3:25, 3:26, 3:28, 4:14, 4:19, 4:19, 4:30, 5:7, 5:10, 5:13, 5:17, 6:5, 6:6, 6:12, 6:13, 6:15, 6:16, 6:20, 7:2, 7:5, 7:23; commanded 2:12, 2:46, 3:4, 3:13, 3:19, 3:20, 4:26, 5:2, 5:29, 6:16, 6:23, 6:24; tell 2:4, 2:7, 2:9, 2:36, 4:9; told 4:7, 4:8, 7:1, 7:16; speak 2:9, 3:29; declare 4:18; saying 4:23; spoken 4:31; say 4:35; spake 6:12
+ALREADY HAS AN ENTRY       H1934 94 hăwāʾ: 'come to pass' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H6966 529 qûm: 'arise' - no translation keeps one word; KJV: set up 2:44, 3:2, 3:3, 3:3, 3:5, 3:7, 3:12, 3:18; arise 2:39, 7:5, 7:17, 7:24; stood 2:31, 3:3, 7:10; set 3:14, 6:1, 6:3; setteth up 2:21, 4:17; stand 2:44, 7:4; establish 6:7, 6:8; set it up 3:1; rose up 3:24; made 5:11; appointeth 5:21; establisheth 6:15; arose 6:19; raised up 7:5; by 7:16; rise 7:24
+LEMMA CHOSEN BY USE        H6032: 453 ʿănâ (30 uses), 6401 ʿănâ (0 uses); took 453
+PROPOSED                   H6032 453 ʿănâ: 'answer'
+PROPOSED                   H1156 13 bĕʿāʾ: 'seek from'
+CHOOSE THE WORD            H7690 600 śaggîʾ: 'great' - no translation keeps one word; KJV: much 4:12, 4:21, 7:5, 7:28; great 2:6, 2:31, 4:10; very 2:12; many 2:48; greatly 5:9; sore 6:14; exceeding 6:23
+ALREADY HAS AN ENTRY       H995 9516 bîn: 'discern' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H4758 4940 marʾeh: 'sight' (main) [proposed], left unchanged (the echo suggests 'appearance')
+ALREADY HAS AN ENTRY       H5648 408 ʿăbad: 'make' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H4438 4571 malkût: 'kingdom' (main) [proposed], left unchanged (the echo suggests 'royalty')
+CHOOSE THE WORD            H8133 645 šĕnāʾ: 'change' - no translation keeps one word; KJV: changed 2:9, 3:19, 3:27, 3:28, 4:16, 5:6, 5:9, 5:10, 6:8, 6:15, 6:17, 7:28; diverse 7:3, 7:7, 7:19, 7:23, 7:24; changeth 2:21; change 7:25
+CHOOSE THE WORD            H927 708 bĕhal: 'alarm' - no translation keeps one word; KJV: troubled 4:5, 4:19, 5:6, 5:9, 7:15, 7:28; haste 2:25, 3:24, 6:19; trouble 4:19, 5:10
+ALREADY HAS AN ENTRY       H3052 199 yĕhab: 'give' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H3202 210 yĕkil: 'be able' - no translation keeps one word; KJV: able 3:17, 4:18, 4:37, 6:20; can 2:10, 3:29; canst 5:16, 5:16; cannot 2:27; couldest 2:47; could 6:4; prevailed 7:21
+PROPOSED                   H3046 198 yĕdaʿ: 'know'
+ALREADY HAS AN ENTRY       H6256 6649 ʿēt: 'time' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H7093 7628 qēṣ: 'end'
+PROPOSED                   H7217 553 rēʾš: 'head'
+PROPOSED                   H3028 196 yad: 'hand'
+PROPOSED                   H998 9518 bînâ: 'understanding'
+ROOT RULE ADDED            H560 400: אֲמַר
+ROOT MEMBER USED ONCE      H3983 279 mēʾmar: no row
+CHOOSE THE WORD (ROOT)     H2370 139 ḥăzâ: 'see'
+CHOOSE THE WORD (ROOT)     H2376 140 ḥĕzû: 'vision'
+CHOOSE THE WORD (ROOT)     H2379 141 ḥăzôt: 'sight'
+ROOT RULE ADDED            H6966 529: קוּם
+CHOOSE THE WORD (ROOT)     H7010 534 qĕyām: 'statute'
+CHOOSE THE WORD (ROOT)     H7011 535 qayyām: 'enduring'
+ROOT MEMBER HAS AN ENTRY   H4758 4940: 'sight' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4759 4941: 'vision' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7200 7753: 'see' [approved]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED TO ENTRY   H1934 94: 'come to pass' [proposed] kept, rule added
+ROOT RULE ADDED            H8133 645: שְׁנָא
+CHOOSE THE WORD (ROOT)     H8140 647 šĕnâ: 'year'
+ROOT RULE ADDED            H3046 198: יְדַע
+CHOOSE THE WORD (ROOT)     H4486 319 mandaʿ: 'knowledge'
+ROOT MEMBER HAS AN ENTRY   H6256 6649: 'time' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H7093 7628: קָצַץ
