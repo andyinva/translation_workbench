@@ -1,0 +1,40 @@
+Echoes file: /home/andrew/projects/translation_prep/output/Song_of_Solomon_echoes.json (Song of Solomon)
+16 proposal(s) written to projects/english_literal/proposals/echoes_song_of_solomon.csv
+
+CHOOSE THE WORD            H1730 1582 dôd: 'beloved' - no translation keeps one word; KJV: beloved 1:14, 1:16, 2:3, 2:8, 2:9, 2:10, 2:16, 2:17, 4:16, 5:1, 5:2, 5:4, 5:5, 5:6, 5:6, 5:8, 5:9, 5:9, 5:9, 5:9, 5:10, 5:16, 6:1, 6:1, 6:2, 6:3, 7:9, 7:11, 7:13, 8:5, 8:14; love 1:2, 1:4, 4:10, 4:10; beloveds 6:3, 7:10; wellbeloved 1:13; loves 7:12
+ALREADY HAS AN ENTRY       H5782 6104 ʿûr: 'rouse oneself' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H3303 3312 yāpeh: 'fair' - no translation keeps one word; KJV: fair 1:15, 1:15, 1:16, 4:1, 4:1, 4:7, 6:10; fairest 1:8, 5:9, 6:1; one 2:10, 2:13; beautiful 6:4
+CHOOSE THE WORD            H7799 8426 šûšan: 'lily' - no translation keeps one word; KJV: lilies 2:16, 4:5, 5:13, 6:2, 6:3, 7:2; lily 2:1, 2:2
+ALREADY HAS AN ENTRY       H5437 5705 sābab: 'turn about' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H8127 8779 šēn: 'tooth' - no translation keeps one word; KJV: teeth 4:2, 6:6; ivory 5:14, 7:4
+PROPOSED                   H7381 7950 rêaḥ: 'fragrance' (also: smell)
+PROPOSED                   H3196 3195 yayin: 'wine'
+LEMMA CHOSEN BY USE        H7462: 8056 rāʿâ (7 uses), 8055 bêt-ʿēqed hārōʿîm (0 uses), 8057 rāʿâ (0 uses), 8058 rāʿâ (0 uses); took 8056
+PROPOSED                   H7462 8056 rāʿâ: 'feed'
+PROPOSED                   H4026 4117 migdāl: 'tower'
+PROPOSED                   H1819 1672 dāmâ: 'like' (also: liken)
+CHOOSE THE WORD            H270 2652 ʾāḥaz: 'grasp' - no translation keeps one word; KJV: hold 3:8, 7:8; take 2:15; held 3:4
+PROPOSED                   H2441 2344 ḥēk: 'palate' (also: throat)
+PROPOSED                   H6315 6720 pûaḥ: 'blow'
+ALREADY HAS AN ENTRY       H6086 6455 ʿēṣ: 'tree' (main) [approved], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H2254: 2139 ḥābal (2 uses), 2138 ḥābal (1 uses), 2137 ḥābal (0 uses); took 2139
+CHOOSE THE WORD            H2254 2139 ḥābal: 'travail' - no translation keeps one word; KJV: brought thee forth 8:5, 8:5; spoil 2:15
+LEMMA CHOSEN BY USE        H4057: 4153 midbār (2 uses), 4152 midbār (1 uses); took 4153
+ALREADY HAS AN ENTRY       H4057 4153 midbār: 'wilderness' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H3885: 3964 lûn (2 uses), 3965 lûn (0 uses); took 3964
+ALREADY HAS AN ENTRY       H3885 3964 lûn: 'stay' (main) [proposed], left unchanged (the echo suggests 'lodge')
+ALREADY HAS AN ENTRY       H4339 4463 mêšār: 'evenness' (main) [proposed], left unchanged (the echo suggests 'upright')
+PICK THE LEMMA BY HAND      H3293: 3297 yaʿar (1 uses), 3298 yaʿar (1 uses)
+ROOT RULE ADDED            H1730 1582: דוד
+ROOT MEMBER USED ONCE      H1736 1588 dûday: no row
+ROOT MEMBER HAS AN ENTRY   H7453 8043: 'friend' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H7462 8056: רָעָה
+CHOOSE THE WORD (ROOT)     H7474 8070 raʿyâ: 'companion'
+ROOT MEMBER HAS AN ENTRY   H4758 4940: 'sight' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7200 7753: 'see' [approved]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H3302 3311 yāpâ: 'be fair'
+ROOT RULE ADDED            H3303 3312: יָפָה
+ROOT MEMBER USED ONCE      H4524 4668 mēsab: no row
+ROOT RULE ADDED TO ENTRY   H5437 5705: 'turn about' [proposed] kept, rule added
+ROOT MEMBER HAS AN ENTRY   H5439 5707: 'around' [approved]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H7799 8426: שׂוּשׂ
