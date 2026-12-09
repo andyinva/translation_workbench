@@ -1,0 +1,53 @@
+Echoes file: ../translation_prep/output/Numbers_echoes.json (Numbers)
+13 proposal(s) written to projects/english_literal/proposals/echoes_numbers.csv
+
+CHOOSE THE WORD            H5265 5511 nāsaʿ: 'pull out' - no translation keeps one word; KJV: removed 12:16, 21:12, 21:13, 33:5, 33:7, 33:9, 33:10, 33:11, 33:14, 33:16, 33:21, 33:24, 33:25, 33:26, 33:28, 33:32, 33:34, 33:36, 33:37, 33:46, 33:47; departed 10:33, 33:3, 33:6, 33:8, 33:13, 33:15, 33:17, 33:18, 33:19, 33:20, 33:27, 33:30, 33:31, 33:35, 33:41, 33:42, 33:43, 33:44, 33:45, 33:48; forward 1:51, 2:17, 2:17, 2:24, 2:34, 4:5, 4:15, 10:5, 10:17, 10:18, 10:21, 10:22, 10:25, 10:28, 10:35, 21:10, 22:1; journeyed 9:17, 9:18, 9:19, 9:20, 9:21, 9:21, 9:22, 9:22, 9:23, 11:35, 12:15, 20:22, 21:4, 21:11, 33:22; went 10:14, 10:33, 33:23, 33:29, 33:33; journey 10:6, 10:13, 33:12; set forth 2:9, 2:16; go 2:31; took 10:12; journeying 10:29; went out 10:34; went forth 11:31; get 14:25
+ALREADY HAS AN ENTRY       H7126 7664 qārab: 'come near' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H2583 2515 ḥānâ: 'decline' - no translation keeps one word; KJV: pitched 1:51, 2:34, 9:18, 12:16, 21:10, 21:11, 21:12, 21:13, 22:1, 33:5, 33:6, 33:7, 33:8, 33:9, 33:15, 33:16, 33:18, 33:19, 33:20, 33:21, 33:22, 33:23, 33:25, 33:27, 33:28, 33:29, 33:31, 33:33, 33:36, 33:37, 33:41, 33:42, 33:43, 33:44, 33:45, 33:47, 33:48, 33:49; encamped 33:10, 33:11, 33:12, 33:13, 33:14, 33:17, 33:24, 33:26, 33:30, 33:32, 33:34, 33:35, 33:46; pitch 1:53, 2:2, 2:2, 2:3, 2:5, 2:12, 3:23, 3:29, 3:35; encamp 1:50, 2:17, 2:27, 3:38, 10:31; tents 1:52, 9:17; rested 9:18, 9:23; abode 9:20, 9:22; lie 10:5, 10:6; abide 31:19
+ALREADY HAS AN ENTRY       H4294 4414 maṭṭeh: 'branch' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H5387: 5650 nāśîʾ (62 uses), 5651 nāśîʾ (0 uses); took 5650
+ALREADY HAS AN ENTRY       H5387 5650 nāśîʾ: 'prince' (main) [approved], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H5712 6024 ʿēdâ: 'congregation' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H6485: 6912 pāqad (103 uses), 6911 pāqad (0 uses), 6913 pĕqûdîm (0 uses); took 6912
+CHOOSE THE WORD            H6485 6912 pāqad: 'attend to' - no translation keeps one word; KJV: numbered 1:19, 1:21, 1:22, 1:23, 1:25, 1:27, 1:29, 1:31, 1:33, 1:35, 1:37, 1:39, 1:41, 1:43, 1:44, 1:44, 1:45, 1:46, 1:47, 2:4, 2:6, 2:8, 2:9, 2:11, 2:13, 2:15, 2:16, 2:19, 2:21, 2:23, 2:24, 2:26, 2:28, 2:30, 2:31, 2:32, 2:32, 2:33, 3:16, 3:22, 3:22, 3:34, 3:39, 3:39, 3:42, 3:43, 4:34, 4:36, 4:37, 4:38, 4:40, 4:41, 4:42, 4:44, 4:45, 4:45, 4:46, 4:46, 4:48, 4:49, 4:49, 7:2, 14:29, 26:7, 26:18, 26:22, 26:25, 26:27, 26:34, 26:37, 26:41, 26:43, 26:47, 26:50, 26:51, 26:54, 26:57, 26:62, 26:62, 26:63, 26:63, 26:64, 26:64; number 1:3, 1:49, 3:15, 3:15, 3:40, 4:23, 4:29, 4:30, 4:37, 4:41; appoint 1:50, 3:10, 4:27; officers 31:14, 31:48; reckon 4:32; visiting 14:18; visited 16:29; set 27:16; lacketh 31:49
+ALREADY HAS AN ENTRY       H168 1528 ʾōhel: 'tent' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H2398 2293 ḥāṭāʾ: 'miss' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H4150 4253 môʿēd: 'appointment' (main) [proposed], left unchanged (the echo suggests 'appointed time')
+LEMMA CHOSEN BY USE        H2403: 2300 ḥaṭṭāʾt (43 uses), 2299 ḥaṭṭāʾâ (0 uses); took 2300
+ALREADY HAS AN ENTRY       H2403 2300 ḥaṭṭāʾt: 'sin' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H4057: 4153 midbār (48 uses), 4152 midbār (0 uses); took 4153
+ALREADY HAS AN ENTRY       H4057 4153 midbār: 'wilderness' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H7133: 7670 qorbān (38 uses), 7671 qurbān (0 uses); took 7670
+ALREADY HAS AN ENTRY       H7133 7670 qorbān: 'qorban' (main) [proposed], left unchanged (the echo suggests 'offering')
+ALREADY HAS AN ENTRY       H582 6145 ʾĕnôš: 'man' (main) [proposed], left unchanged (agrees with the echo)
+LEMMA CHOSEN BY USE        H3722: 3783 kipper (16 uses), 3784 kāpar (0 uses); took 3783
+ALREADY HAS AN ENTRY       H3722 3783 kipper: 'atonement' (main) [proposed], left unchanged (the echo suggests 'expiate')
+PROPOSED                   H4264 4382 maḥăneh: 'camp'
+PROPOSED                   H5159 5392 naḥălâ: 'inheritance'
+PROPOSED                   H4557 4708 mispār: 'number'
+ALREADY HAS AN ENTRY       H6242 6634 ʿeśrîm: 'twenty' (main) [approved], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H5439 5707 sābîb: 'around' (main) [approved], left unchanged (the echo suggests 'about')
+CHOOSE THE WORD (ROOT)     H4853 5045 maśśāʾ: 'load'
+CHOOSE THE WORD (ROOT)     H5375 5638 nāśāʾ: 'lift'
+ROOT MEMBER HAS AN ENTRY   H5387 5650: 'prince' [approved]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4940 5152: 'clan' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H2583 2515: חָנָה
+ROOT RULE ADDED            H4264 4382: חָנָה
+CHOOSE THE WORD (ROOT)     H4550 4700 massaʿ: 'pulling up'
+ROOT RULE ADDED            H5265 5511: נָסַע
+ROOT MEMBER HAS AN ENTRY   H4191 4299: 'die' [approved]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H4194 4302 māwet: 'death'
+ROOT MEMBER HAS AN ENTRY   H7126 7664: 'come near' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H7131 7668 qārēb: 'approaching'
+ROOT MEMBER HAS AN ENTRY   H7133 7670: 'qorban' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H7138 7677: 'near' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4294 4414: 'branch' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5186 5425: 'stretch out' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3259 3260: 'appoint' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H4150 4253: 'appointment' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5712 6024: 'congregation' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H6485 6912: פָּקַד
+CHOOSE THE WORD (ROOT)     H6486 6914 pĕquddâ: 'oversight'
+ROOT MEMBER HAS AN ENTRY   H168 1528: 'tent' [proposed]; left unchanged (approved, or it has a rule already)
+CHOOSE THE WORD (ROOT)     H5157 5389 nāḥal: 'get as a possession'
+ROOT RULE ADDED            H5159 5392: נחל
