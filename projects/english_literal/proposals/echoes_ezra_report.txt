@@ -1,0 +1,40 @@
+Echoes file: /home/andrew/projects/translation_prep/output/Ezra_echoes.json (Ezra)
+18 proposal(s) written to projects/english_literal/proposals/echoes_ezra.csv
+
+CHOOSE THE WORD            H2942 188 ṭĕʿēm: 'taste' - no translation keeps one word; KJV: decree 5:13, 5:17, 6:1, 6:3, 6:8, 6:11, 6:12, 7:13, 7:21; chancellor 4:8, 4:9, 4:17; commanded 4:19, 5:3, 5:9; commandment 4:21, 6:14
+PROPOSED                   H5675 413 ʿăbar: 'beyond'
+CHOOSE THE WORD            H7761 608 śûm: 'set' - no translation keeps one word; KJV: made 5:13, 5:14, 5:17, 6:1, 6:3, 6:11, 6:12; commanded 4:19, 5:3, 5:9; make 6:8, 7:13, 7:21; give 4:21; given 4:21; laid 5:8
+CHOOSE THE WORD            H5648 408 ʿăbad: 'make' - no translation keeps one word; KJV: do 4:22, 6:8, 7:18, 7:18, 7:26; done 6:12, 7:21, 7:23; made 4:19, 6:11; moved 4:15; goeth 5:8; did 6:13; kept 6:16; executed 7:26
+PROPOSED                   H1473 1311 gôlâ: 'exile'
+CHOOSE THE WORD            H1934 94 hăwāʾ: 'come to pass' - no translation keeps one word; KJV: be 6:8, 6:9, 7:23, 7:26; known 4:13, 5:8; was 5:5, 5:11; it 4:12; been 4:20; heed 4:22; ceased 4:24; ye 6:6; offer 6:10; judge 7:25; do 7:26
+PROPOSED                   H3052 199 yĕhab: 'give'
+ALREADY HAS AN ENTRY       H3615 3663 kālâ: 'be complete' (main) [proposed], left unchanged (agrees with the echo)
+CHOOSE THE WORD            H3606 240 kōl: 'the whole' - no translation keeps one word; KJV: all 4:20, 5:7, 6:12, 6:17, 7:13, 7:16, 7:16, 7:21, 7:25, 7:25; whosoever 6:11, 7:26; because 4:14; as 7:14; that 7:17; whatsoever 7:23; any 7:24
+ALREADY HAS AN ENTRY       H2388 2282 ḥāzaq: 'be firm' (main) [proposed], left unchanged (agrees with the echo)
+PROPOSED                   H1124 10 bĕnâ: 'build'
+ALREADY HAS AN ENTRY       H6242 6634 ʿeśrîm: 'twenty' (main) [approved], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H2320 2212 ḥōdeš: 'month' (main) [proposed], left unchanged (the echo suggests 'newness')
+PROPOSED                   H7972 627 šĕlaḥ: 'sent'
+PROPOSED                   H7606 592 šĕʾār: 'rest'
+ALREADY HAS AN ENTRY       H7223 7778 riʾšôn: 'first' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H4438 4571 malkût: 'kingdom' (main) [proposed], left unchanged (agrees with the echo)
+ALREADY HAS AN ENTRY       H1875 1729 dāraš: 'resort to' (main) [proposed], left unchanged (the echo suggests 'seek')
+CHECK THE RENDERING        H5068 5290 nādab: 'incite' (also: freewill offerings, freewill offering) - the keeping translations use different words
+CHOOSE THE WORD            H1459 34 gaw: 'midst' - no translation keeps one word; KJV: same 4:15; wherein 5:7; therein 6:2
+ROOT MEMBER HAS AN ENTRY   H4609 4764: 'step' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5927 6284: 'go up' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H5930 6287: 'olah' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H5648 408: עֲבַד
+CHOOSE THE WORD (ROOT)     H5649 409 ʿăbad: 'slave'
+CHOOSE THE WORD (ROOT)     H5673 412 ʿăbîdâ: 'work'
+CHOOSE THE WORD (ROOT)     H2941 187 ṭĕʿēm: 'taste'
+ROOT RULE ADDED            H2942 188: טְעֵם
+ROOT RULE ADDED            H1473 1311: גָּלָה
+ROOT RULE ADDED TO ENTRY   H1540 1380: 'uncover' [proposed] kept, rule added
+ROOT RULE ADDED            H7761 608: שׂוּם
+ROOT MEMBER HAS AN ENTRY   H3615 3663: 'be complete' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT MEMBER HAS AN ENTRY   H3627 3677: 'vessel' [proposed]; left unchanged (approved, or it has a rule already)
+ROOT RULE ADDED            H3606 240: כֹּל
+ROOT RULE ADDED TO ENTRY   H2320 2212: 'month' [proposed] kept, rule added
+ROOT RULE ADDED            H7606 592: שְׁאָר
+ROOT RULE ADDED            H1124 10: בְּנָה
