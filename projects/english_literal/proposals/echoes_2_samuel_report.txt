@@ -54,3 +54,5 @@ ROOT MEMBER USED ONCE      H2616 2551 ḥāsad: no row
 ROOT RULE ADDED TO ENTRY   H2617 2553: 'mercy' [proposed] kept, rule added
 ROOT MEMBER USED ONCE      H2623 2560 ḥāsîd: no row
 ROOT RULE ADDED TO ENTRY   H2428 2328: 'strength' [proposed] kept, rule added
+
+REMOVED AFTER REVIEW: H1295 1111 berekah, pool (not of barak, bless)

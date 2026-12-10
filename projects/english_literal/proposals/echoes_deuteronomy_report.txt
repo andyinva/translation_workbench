@@ -61,3 +61,5 @@ ROOT MEMBER HAS AN ENTRY   H784 8472: 'fire' [proposed]; left unchanged (approve
 ROOT MEMBER USED ONCE      H799 8627 ʾešdāt: no row
 ROOT MEMBER HAS AN ENTRY   H801 8652: 'an offering made by fire' [proposed]; left unchanged (approved, or it has a rule already)
 ROOT RULE ADDED            H2205 2085: זקן
+
+REMOVED AFTER REVIEW: H8492 9183 tirosh, new wine (not of yarash, possess)
